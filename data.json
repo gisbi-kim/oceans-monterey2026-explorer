@@ -9,7 +9,7 @@
     ],
     "type": "Oral",
     "session": "T02-I Vehicles & Platforms: AUV Design & Deployment",
-    "code": "TuA2.1",
+    "code": "TuA2",
     "date": "2026-09-22",
     "time": "13:30–13:45",
     "room": "Hotel-Bonsai II/III",
@@ -21,7 +21,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tua2_01",
     "affiliations": [
       "Virginia Tech"
-    ]
+    ],
+    "presentation": "TuA2.1"
   },
   {
     "id": "139",
@@ -35,7 +36,7 @@
     ],
     "type": "Oral",
     "session": "T02-I Vehicles & Platforms: AUV Design & Deployment",
-    "code": "TuA2.2",
+    "code": "TuA2",
     "date": "2026-09-22",
     "time": "13:45–14:00",
     "room": "Hotel-Bonsai II/III",
@@ -47,7 +48,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tua2_02",
     "affiliations": [
       "Zhejiang University"
-    ]
+    ],
+    "presentation": "TuA2.2"
   },
   {
     "id": "598",
@@ -67,7 +69,7 @@
     ],
     "type": "Oral",
     "session": "T02-I Vehicles & Platforms: AUV Design & Deployment",
-    "code": "TuA2.3",
+    "code": "TuA2",
     "date": "2026-09-22",
     "time": "14:00–14:15",
     "room": "Hotel-Bonsai II/III",
@@ -79,7 +81,8 @@
     "affiliations": [
       "Santa Clara University",
       "Santa Clara Univercity"
-    ]
+    ],
+    "presentation": "TuA2.3"
   },
   {
     "id": "245",
@@ -92,7 +95,7 @@
     ],
     "type": "Oral",
     "session": "T02-I Vehicles & Platforms: AUV Design & Deployment",
-    "code": "TuA2.4",
+    "code": "TuA2",
     "date": "2026-09-22",
     "time": "14:15–14:30",
     "room": "Hotel-Bonsai II/III",
@@ -105,7 +108,8 @@
     "affiliations": [
       "Florida Atlantic University",
       "Sandia National Laboratories"
-    ]
+    ],
+    "presentation": "TuA2.4"
   },
   {
     "id": "328",
@@ -122,7 +126,7 @@
     ],
     "type": "Oral",
     "session": "T02-I Vehicles & Platforms: AUV Design & Deployment",
-    "code": "TuA2.5",
+    "code": "TuA2",
     "date": "2026-09-22",
     "time": "14:30–14:45",
     "room": "Hotel-Bonsai II/III",
@@ -134,7 +138,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tua2_05",
     "affiliations": [
       "Woods Hole Oceanographic Institution"
-    ]
+    ],
+    "presentation": "TuA2.5"
   },
   {
     "id": "204",
@@ -150,7 +155,7 @@
     ],
     "type": "Oral",
     "session": "T02-I Vehicles & Platforms: AUV Design & Deployment",
-    "code": "TuA2.6",
+    "code": "TuA2",
     "date": "2026-09-22",
     "time": "14:45–15:00",
     "room": "Hotel-Bonsai II/III",
@@ -164,7 +169,8 @@
       "Aalborg University Esbjerg",
       "Aalborg University",
       "Admiral Makarov National University of Shipbuilding"
-    ]
+    ],
+    "presentation": "TuA2.6"
   },
   {
     "id": "42",
@@ -175,7 +181,7 @@
     ],
     "type": "Oral",
     "session": "T01-I Autonomy: Planning & Adaptive Sampling",
-    "code": "TuA4.1",
+    "code": "TuA4",
     "date": "2026-09-22",
     "time": "13:30–13:45",
     "room": "Hotel-Ironwood",
@@ -188,7 +194,8 @@
     "affiliations": [
       "Naval Undersea Warfare Center Division Keyport",
       "NUWC-Keyport"
-    ]
+    ],
+    "presentation": "TuA4.1"
   },
   {
     "id": "53",
@@ -199,7 +206,7 @@
     ],
     "type": "Oral",
     "session": "T01-I Autonomy: Planning & Adaptive Sampling",
-    "code": "TuA4.2",
+    "code": "TuA4",
     "date": "2026-09-22",
     "time": "13:45–14:00",
     "room": "Hotel-Ironwood",
@@ -210,7 +217,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tua4_02",
     "affiliations": [
       "University of North Florida"
-    ]
+    ],
+    "presentation": "TuA4.2"
   },
   {
     "id": "93",
@@ -222,7 +230,7 @@
     ],
     "type": "Oral",
     "session": "T01-I Autonomy: Planning & Adaptive Sampling",
-    "code": "TuA4.3",
+    "code": "TuA4",
     "date": "2026-09-22",
     "time": "14:00–14:15",
     "room": "Hotel-Ironwood",
@@ -236,7 +244,8 @@
       "Pacific Northwest National Laboratory",
       "Applied Physics Laboratory University of Washington Seattle, USA",
       "NUWC-Keyport"
-    ]
+    ],
+    "presentation": "TuA4.3"
   },
   {
     "id": "376",
@@ -250,7 +259,7 @@
     ],
     "type": "Oral",
     "session": "T01-I Autonomy: Planning & Adaptive Sampling",
-    "code": "TuA4.4",
+    "code": "TuA4",
     "date": "2026-09-22",
     "time": "14:15–14:30",
     "room": "Hotel-Ironwood",
@@ -264,7 +273,8 @@
       "ONERA",
       "Université De Toulon",
       "LIRMM, University Montpellier 2, CNRS"
-    ]
+    ],
+    "presentation": "TuA4.4"
   },
   {
     "id": "101",
@@ -276,7 +286,7 @@
     ],
     "type": "Oral",
     "session": "T01-I Autonomy: Planning & Adaptive Sampling",
-    "code": "TuA4.5",
+    "code": "TuA4",
     "date": "2026-09-22",
     "time": "14:30–14:45",
     "room": "Hotel-Ironwood",
@@ -289,7 +299,8 @@
     "affiliations": [
       "NSWC PCD",
       "Virginia Tech"
-    ]
+    ],
+    "presentation": "TuA4.5"
   },
   {
     "id": "493",
@@ -300,7 +311,7 @@
     ],
     "type": "Oral",
     "session": "T01-I Autonomy: Planning & Adaptive Sampling",
-    "code": "TuA4.6",
+    "code": "TuA4",
     "date": "2026-09-22",
     "time": "14:45–15:00",
     "room": "Hotel-Ironwood",
@@ -313,7 +324,8 @@
     "affiliations": [
       "Harvard University",
       "Massachusetts Institute of Technology"
-    ]
+    ],
+    "presentation": "TuA4.6"
   },
   {
     "id": "62",
@@ -324,7 +336,7 @@
     ],
     "type": "Oral",
     "session": "T03-I Navigation & Control: Acoustic Positioning",
-    "code": "TuA5.1",
+    "code": "TuA5",
     "date": "2026-09-22",
     "time": "13:30–13:45",
     "room": "Hotel-Redwood",
@@ -335,7 +347,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tua5_01",
     "affiliations": [
       "McGill University"
-    ]
+    ],
+    "presentation": "TuA5.1"
   },
   {
     "id": "141",
@@ -357,7 +370,7 @@
     ],
     "type": "Oral",
     "session": "T03-I Navigation & Control: Acoustic Positioning",
-    "code": "TuA5.2",
+    "code": "TuA5",
     "date": "2026-09-22",
     "time": "13:45–14:00",
     "room": "Hotel-Redwood",
@@ -371,7 +384,8 @@
       "KTH Royal Institute of Technology",
       "Newcastle University",
       "KTH"
-    ]
+    ],
+    "presentation": "TuA5.2"
   },
   {
     "id": "52",
@@ -385,7 +399,7 @@
     ],
     "type": "Oral",
     "session": "T03-I Navigation & Control: Acoustic Positioning",
-    "code": "TuA5.3",
+    "code": "TuA5",
     "date": "2026-09-22",
     "time": "14:00–14:15",
     "room": "Hotel-Redwood",
@@ -401,7 +415,8 @@
       "University of Washington",
       "Applied Physics Laboratory, University of Washington",
       "NUWC-Keyport"
-    ]
+    ],
+    "presentation": "TuA5.3"
   },
   {
     "id": "456",
@@ -418,7 +433,7 @@
     ],
     "type": "Oral",
     "session": "T03-I Navigation & Control: Acoustic Positioning",
-    "code": "TuA5.4",
+    "code": "TuA5",
     "date": "2026-09-22",
     "time": "14:15–14:30",
     "room": "Hotel-Redwood",
@@ -430,7 +445,8 @@
       "MBARI",
       "Monterey Bay Aquarium Research Institute (MBARI)",
       "Monterey Bay Aquarium Research Institute"
-    ]
+    ],
+    "presentation": "TuA5.4"
   },
   {
     "id": "39",
@@ -446,7 +462,7 @@
     ],
     "type": "Oral",
     "session": "T03-I Navigation & Control: Acoustic Positioning",
-    "code": "TuA5.5",
+    "code": "TuA5",
     "date": "2026-09-22",
     "time": "14:30–14:45",
     "room": "Hotel-Redwood",
@@ -462,7 +478,8 @@
       "KTH Royal Institute of Technology",
       "Massachusetts Institute of Technology",
       "KTH"
-    ]
+    ],
+    "presentation": "TuA5.5"
   },
   {
     "id": "69",
@@ -476,7 +493,7 @@
     ],
     "type": "Oral",
     "session": "T03-I Navigation & Control: Acoustic Positioning",
-    "code": "TuA5.6",
+    "code": "TuA5",
     "date": "2026-09-22",
     "time": "14:45–15:00",
     "room": "Hotel-Redwood",
@@ -490,7 +507,8 @@
       "The University of Tokyo",
       "Wakachiku Construction Co., Ltd",
       "The Univeristy of Tokyo"
-    ]
+    ],
+    "presentation": "TuA5.6"
   },
   {
     "id": "365",
@@ -503,7 +521,7 @@
     ],
     "type": "Oral",
     "session": "T06-I Imaging & Vision: Ecology & Habitat Imaging",
-    "code": "TuA6.1",
+    "code": "TuA6",
     "date": "2026-09-22",
     "time": "13:30–13:45",
     "room": "Hotel-Cottonwood",
@@ -515,7 +533,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tua6_01",
     "affiliations": [
       "Grand Valley State University"
-    ]
+    ],
+    "presentation": "TuA6.1"
   },
   {
     "id": "563",
@@ -527,7 +546,7 @@
     ],
     "type": "Oral",
     "session": "T06-I Imaging & Vision: Ecology & Habitat Imaging",
-    "code": "TuA6.2",
+    "code": "TuA6",
     "date": "2026-09-22",
     "time": "13:45–14:00",
     "room": "Hotel-Cottonwood",
@@ -539,7 +558,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tua6_02",
     "affiliations": [
       "Oceans Forward"
-    ]
+    ],
+    "presentation": "TuA6.2"
   },
   {
     "id": "381",
@@ -556,7 +576,7 @@
     ],
     "type": "Oral",
     "session": "T06-I Imaging & Vision: Ecology & Habitat Imaging",
-    "code": "TuA6.3",
+    "code": "TuA6",
     "date": "2026-09-22",
     "time": "14:00–14:15",
     "room": "Hotel-Cottonwood",
@@ -575,7 +595,8 @@
       "Cluster Innovation Center, University of Delhi",
       "Institute for Digital Media Education, University of Teacher Education Styria, Graz, Austria",
       "Institute of Software Engineering and Artificial Intelligence, Graz University of Technology, Graz, Austria"
-    ]
+    ],
+    "presentation": "TuA6.3"
   },
   {
     "id": "445",
@@ -586,7 +607,7 @@
     ],
     "type": "Oral",
     "session": "T06-I Imaging & Vision: Ecology & Habitat Imaging",
-    "code": "TuA6.4",
+    "code": "TuA6",
     "date": "2026-09-22",
     "time": "14:15–14:30",
     "room": "Hotel-Cottonwood",
@@ -599,7 +620,8 @@
     "affiliations": [
       "Center for Coastal and Ocean Mapping, University of New Hampshire",
       "University of New Hampshire"
-    ]
+    ],
+    "presentation": "TuA6.4"
   },
   {
     "id": "477",
@@ -612,7 +634,7 @@
     ],
     "type": "Oral",
     "session": "T06-I Imaging & Vision: Ecology & Habitat Imaging",
-    "code": "TuA6.5",
+    "code": "TuA6",
     "date": "2026-09-22",
     "time": "14:30–14:45",
     "room": "Hotel-Cottonwood",
@@ -627,7 +649,8 @@
       "George Mason University",
       "Syracuse University",
       "City of Virginia Beach"
-    ]
+    ],
+    "presentation": "TuA6.5"
   },
   {
     "id": "135",
@@ -638,7 +661,7 @@
     ],
     "type": "Oral",
     "session": "T06-I Imaging & Vision: Ecology & Habitat Imaging",
-    "code": "TuA6.6",
+    "code": "TuA6",
     "date": "2026-09-22",
     "time": "14:45–15:00",
     "room": "Hotel-Cottonwood",
@@ -649,7 +672,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tua6_06",
     "affiliations": [
       "National Sun Yat-Sen University"
-    ]
+    ],
+    "presentation": "TuA6.6"
   },
   {
     "id": "622",
@@ -661,7 +685,7 @@
     ],
     "type": "Oral",
     "session": "T04-I Sonar & Acoustics: Source Localization",
-    "code": "TuA7.1",
+    "code": "TuA7",
     "date": "2026-09-22",
     "time": "13:30–13:45",
     "room": "Hotel-Bonsai I",
@@ -674,7 +698,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tua7_01",
     "affiliations": [
       "Seoul National University"
-    ]
+    ],
+    "presentation": "TuA7.1"
   },
   {
     "id": "109",
@@ -686,7 +711,7 @@
     ],
     "type": "Oral",
     "session": "T04-I Sonar & Acoustics: Source Localization",
-    "code": "TuA7.2",
+    "code": "TuA7",
     "date": "2026-09-22",
     "time": "13:45–14:00",
     "room": "Hotel-Bonsai I",
@@ -698,7 +723,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tua7_02",
     "affiliations": [
       "National Sun Yat-Sen University"
-    ]
+    ],
+    "presentation": "TuA7.2"
   },
   {
     "id": "54",
@@ -709,7 +735,7 @@
     ],
     "type": "Oral",
     "session": "T04-I Sonar & Acoustics: Source Localization",
-    "code": "TuA7.3",
+    "code": "TuA7",
     "date": "2026-09-22",
     "time": "14:00–14:15",
     "room": "Hotel-Bonsai I",
@@ -724,7 +750,8 @@
     "affiliations": [
       "Sejong University",
       "Seoul National University"
-    ]
+    ],
+    "presentation": "TuA7.3"
   },
   {
     "id": "196",
@@ -737,7 +764,7 @@
     ],
     "type": "Oral",
     "session": "T04-I Sonar & Acoustics: Source Localization",
-    "code": "TuA7.4",
+    "code": "TuA7",
     "date": "2026-09-22",
     "time": "14:15–14:30",
     "room": "Hotel-Bonsai I",
@@ -750,7 +777,8 @@
     "affiliations": [
       "Sejong University",
       "KRISO"
-    ]
+    ],
+    "presentation": "TuA7.4"
   },
   {
     "id": "485",
@@ -764,7 +792,7 @@
     ],
     "type": "Oral",
     "session": "T04-I Sonar & Acoustics: Source Localization",
-    "code": "TuA7.5",
+    "code": "TuA7",
     "date": "2026-09-22",
     "time": "14:30–14:45",
     "room": "Hotel-Bonsai I",
@@ -778,7 +806,8 @@
       "Massachusetts Institute of Technology",
       "Northeastern University, Boston",
       "Northeastern University"
-    ]
+    ],
+    "presentation": "TuA7.5"
   },
   {
     "id": "81",
@@ -792,7 +821,7 @@
     ],
     "type": "Oral",
     "session": "T04-I Sonar & Acoustics: Source Localization",
-    "code": "TuA7.6",
+    "code": "TuA7",
     "date": "2026-09-22",
     "time": "14:45–15:00",
     "room": "Hotel-Bonsai I",
@@ -806,7 +835,8 @@
       "Haifa University",
       "University of Haifa",
       "Hatter Department of Marine Technologies, Charney School of Marine Sciences, University of Haifa"
-    ]
+    ],
+    "presentation": "TuA7.6"
   },
   {
     "id": "27",
@@ -820,7 +850,7 @@
     ],
     "type": "Oral",
     "session": "T08-I Ocean Observing: Sensors & Calibration",
-    "code": "TuA8.1",
+    "code": "TuA8",
     "date": "2026-09-22",
     "time": "13:30–13:45",
     "room": "Center-Colton I",
@@ -836,7 +866,8 @@
       "National Metrology Institute of Japan (NMIJ), AIST",
       "Tohoku University",
       "JAMSTEC"
-    ]
+    ],
+    "presentation": "TuA8.1"
   },
   {
     "id": "618",
@@ -856,7 +887,7 @@
     ],
     "type": "Oral",
     "session": "T08-I Ocean Observing: Sensors & Calibration",
-    "code": "TuA8.2",
+    "code": "TuA8",
     "date": "2026-09-22",
     "time": "13:45–14:00",
     "room": "Center-Colton I",
@@ -873,7 +904,8 @@
       "National Research Institute for Earth Science and Disaster Resilience",
       "Yokogawa Electric Corporation",
       "The University of Tokyo"
-    ]
+    ],
+    "presentation": "TuA8.2"
   },
   {
     "id": "270",
@@ -886,7 +918,7 @@
     ],
     "type": "Oral",
     "session": "T08-I Ocean Observing: Sensors & Calibration",
-    "code": "TuA8.3",
+    "code": "TuA8",
     "date": "2026-09-22",
     "time": "14:00–14:15",
     "room": "Center-Colton I",
@@ -898,7 +930,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tua8_03",
     "affiliations": [
       "NOAA"
-    ]
+    ],
+    "presentation": "TuA8.3"
   },
   {
     "id": "277",
@@ -911,7 +944,7 @@
     ],
     "type": "Oral",
     "session": "T08-I Ocean Observing: Sensors & Calibration",
-    "code": "TuA8.4",
+    "code": "TuA8",
     "date": "2026-09-22",
     "time": "14:15–14:30",
     "room": "Center-Colton I",
@@ -925,7 +958,8 @@
       "NOAA National Data Buoy Center",
       "ECS / National Data Buoy Center",
       "NOAA Pacific Marine Environmental Laboratory"
-    ]
+    ],
+    "presentation": "TuA8.4"
   },
   {
     "id": "483",
@@ -940,7 +974,7 @@
     ],
     "type": "Oral",
     "session": "T08-I Ocean Observing: Sensors & Calibration",
-    "code": "TuA8.5",
+    "code": "TuA8",
     "date": "2026-09-22",
     "time": "14:30–14:45",
     "room": "Center-Colton I",
@@ -954,7 +988,8 @@
       "3newable",
       "Woods Hole Oceanographic Institution",
       "Oregon State University"
-    ]
+    ],
+    "presentation": "TuA8.5"
   },
   {
     "id": "590",
@@ -967,7 +1002,7 @@
     ],
     "type": "Oral",
     "session": "T10-I Ocean Environment: Pollution & Ecosystems",
-    "code": "TuA9.1",
+    "code": "TuA9",
     "date": "2026-09-22",
     "time": "13:30–13:45",
     "room": "Center-Colton II",
@@ -981,7 +1016,8 @@
       "Northwest Pacific Region Environmental Cooperation (NPEC)",
       "Soka University",
       "Nagoya University"
-    ]
+    ],
+    "presentation": "TuA9.1"
   },
   {
     "id": "613",
@@ -994,7 +1030,7 @@
     ],
     "type": "Oral",
     "session": "T10-I Ocean Environment: Pollution & Ecosystems",
-    "code": "TuA9.2",
+    "code": "TuA9",
     "date": "2026-09-22",
     "time": "13:45–14:00",
     "room": "Center-Colton II",
@@ -1006,7 +1042,8 @@
     "affiliations": [
       "University of Iowa",
       "Louisiana State University"
-    ]
+    ],
+    "presentation": "TuA9.2"
   },
   {
     "id": "66",
@@ -1017,7 +1054,7 @@
     ],
     "type": "Oral",
     "session": "T10-I Ocean Environment: Pollution & Ecosystems",
-    "code": "TuA9.3",
+    "code": "TuA9",
     "date": "2026-09-22",
     "time": "14:00–14:15",
     "room": "Center-Colton II",
@@ -1029,7 +1066,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tua9_03",
     "affiliations": [
       "Florida International University"
-    ]
+    ],
+    "presentation": "TuA9.3"
   },
   {
     "id": "372",
@@ -1044,7 +1082,7 @@
     ],
     "type": "Oral",
     "session": "T10-I Ocean Environment: Pollution & Ecosystems",
-    "code": "TuA9.4",
+    "code": "TuA9",
     "date": "2026-09-22",
     "time": "14:15–14:30",
     "room": "Center-Colton II",
@@ -1058,7 +1096,8 @@
       "Florida Institute of Technology",
       "Florida Tech",
       "United States Naval Academy"
-    ]
+    ],
+    "presentation": "TuA9.4"
   },
   {
     "id": "320",
@@ -1071,7 +1110,7 @@
     ],
     "type": "Oral",
     "session": "T10-I Ocean Environment: Pollution & Ecosystems",
-    "code": "TuA9.5",
+    "code": "TuA9",
     "date": "2026-09-22",
     "time": "14:30–14:45",
     "room": "Center-Colton II",
@@ -1084,7 +1123,8 @@
     "affiliations": [
       "The University of Tokyo",
       "Ambitious Technologies, Ltd"
-    ]
+    ],
+    "presentation": "TuA9.5"
   },
   {
     "id": "520",
@@ -1094,7 +1134,7 @@
     ],
     "type": "Oral",
     "session": "T12-I Policy & Society: Coastal Resilience",
-    "code": "TuA10.1",
+    "code": "TuA10",
     "date": "2026-09-22",
     "time": "13:30–13:45",
     "room": "Center-Colton III",
@@ -1106,7 +1146,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tua10_01",
     "affiliations": [
       "Virginia Institute of Marine Science"
-    ]
+    ],
+    "presentation": "TuA10.1"
   },
   {
     "id": "510",
@@ -1119,7 +1160,7 @@
     ],
     "type": "Oral",
     "session": "T12-I Policy & Society: Coastal Resilience",
-    "code": "TuA10.2",
+    "code": "TuA10",
     "date": "2026-09-22",
     "time": "13:45–14:00",
     "room": "Center-Colton III",
@@ -1132,7 +1173,8 @@
     "affiliations": [
       "University of Puerto Rico - Mayagüez",
       "Sandia National Laboratories"
-    ]
+    ],
+    "presentation": "TuA10.2"
   },
   {
     "id": "513",
@@ -1144,7 +1186,7 @@
     ],
     "type": "Oral",
     "session": "T12-I Policy & Society: Coastal Resilience",
-    "code": "TuA10.3",
+    "code": "TuA10",
     "date": "2026-09-22",
     "time": "14:00–14:15",
     "room": "Center-Colton III",
@@ -1156,7 +1198,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tua10_03",
     "affiliations": [
       "Sandia National Laboratories"
-    ]
+    ],
+    "presentation": "TuA10.3"
   },
   {
     "id": "539",
@@ -1169,7 +1212,7 @@
     ],
     "type": "Oral",
     "session": "T12-I Policy & Society: Coastal Resilience",
-    "code": "TuA10.4",
+    "code": "TuA10",
     "date": "2026-09-22",
     "time": "14:15–14:30",
     "room": "Center-Colton III",
@@ -1182,7 +1225,8 @@
     "affiliations": [
       "Universidad De Los Andes",
       "Sandia National Laboratories"
-    ]
+    ],
+    "presentation": "TuA10.4"
   },
   {
     "id": "416",
@@ -1194,7 +1238,7 @@
     ],
     "type": "Oral",
     "session": "T12-I Policy & Society: Coastal Resilience",
-    "code": "TuA10.5",
+    "code": "TuA10",
     "date": "2026-09-22",
     "time": "14:30–14:45",
     "room": "Center-Colton III",
@@ -1206,7 +1250,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tua10_05",
     "affiliations": [
       "Naval Postgraduate School"
-    ]
+    ],
+    "presentation": "TuA10.5"
   },
   {
     "id": "128",
@@ -1216,7 +1261,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.1",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -1227,7 +1272,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tubp_01",
     "affiliations": [
       "Olin College of Engineering"
-    ]
+    ],
+    "presentation": "TuBP.1"
   },
   {
     "id": "414",
@@ -1241,7 +1287,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.2",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -1254,7 +1300,8 @@
     "affiliations": [
       "University of Michigan",
       "University of Michigan, Ann Arbor"
-    ]
+    ],
+    "presentation": "TuBP.2"
   },
   {
     "id": "293",
@@ -1268,7 +1315,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.3",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -1281,7 +1328,8 @@
     "affiliations": [
       "University of Delaware",
       "Massachusetts Institute of Technology"
-    ]
+    ],
+    "presentation": "TuBP.3"
   },
   {
     "id": "359",
@@ -1293,7 +1341,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.4",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -1306,7 +1354,8 @@
     "affiliations": [
       "University of California, Davis",
       "Oregon State University"
-    ]
+    ],
+    "presentation": "TuBP.4"
   },
   {
     "id": "36",
@@ -1318,7 +1367,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.5",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -1331,7 +1380,8 @@
     "affiliations": [
       "Aalborg University",
       "Aalborg University Esbjerg"
-    ]
+    ],
+    "presentation": "TuBP.5"
   },
   {
     "id": "70",
@@ -1344,7 +1394,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.6",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -1358,7 +1408,8 @@
       "National Sun Yat-Sen University",
       "National Kaohsiung University of Science and Technology; Taiwan Ocean Research Institute, NIAR",
       "Taiwan Ocean Research Institute"
-    ]
+    ],
+    "presentation": "TuBP.6"
   },
   {
     "id": "102",
@@ -1375,7 +1426,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.7",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -1390,7 +1441,8 @@
       "Massachusetts Institute of Technology",
       "MIT",
       "The Charles Stark Draper Laboratory"
-    ]
+    ],
+    "presentation": "TuBP.7"
   },
   {
     "id": "420",
@@ -1400,7 +1452,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.8",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -1412,7 +1464,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tubp_08",
     "affiliations": [
       "Florida Atlantic University"
-    ]
+    ],
+    "presentation": "TuBP.8"
   },
   {
     "id": "392",
@@ -1425,7 +1478,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.9",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -1440,7 +1493,8 @@
       "University of Puerto Rico - Mayagüez Campus",
       "Professor of Electrical Engineering, UPR-Mayagüez",
       "University of Puerto Rico"
-    ]
+    ],
+    "presentation": "TuBP.9"
   },
   {
     "id": "343",
@@ -1453,7 +1507,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.10",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -1466,7 +1520,8 @@
       "Florida Tech",
       "Florida Institute of Technology",
       "University"
-    ]
+    ],
+    "presentation": "TuBP.10"
   },
   {
     "id": "575",
@@ -1479,7 +1534,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.11",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -1491,7 +1546,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tubp_11",
     "affiliations": [
       "University of Florence"
-    ]
+    ],
+    "presentation": "TuBP.11"
   },
   {
     "id": "579",
@@ -1508,7 +1564,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.12",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -1524,7 +1580,8 @@
       "Michigan Technological University",
       "North Slope Borough Department of Wildlife Management",
       "University of Alaska Fairbanks"
-    ]
+    ],
+    "presentation": "TuBP.12"
   },
   {
     "id": "68",
@@ -1534,7 +1591,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.13",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -1546,7 +1603,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tubp_13",
     "affiliations": [
       "IDEA Consultants, Inc"
-    ]
+    ],
+    "presentation": "TuBP.13"
   },
   {
     "id": "234",
@@ -1557,7 +1615,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.14",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -1570,7 +1628,8 @@
     "affiliations": [
       "KTH Royal Institute of Technology",
       "University of Michigan"
-    ]
+    ],
+    "presentation": "TuBP.14"
   },
   {
     "id": "295",
@@ -1582,7 +1641,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.15",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -1596,7 +1655,8 @@
       "Woods Hole Oceanographic Institution",
       "Woods Hole Oceanographic Inst. (WHOI)",
       "WHOI"
-    ]
+    ],
+    "presentation": "TuBP.15"
   },
   {
     "id": "25",
@@ -1608,7 +1668,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.16",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -1622,7 +1682,8 @@
       "UTAD, INESCTEC",
       "INESC TEC/FEUP",
       "INESC TEC"
-    ]
+    ],
+    "presentation": "TuBP.16"
   },
   {
     "id": "132",
@@ -1635,7 +1696,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.17",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -1650,7 +1711,8 @@
       "National Sun Yat-Sen University",
       "Taiwan Ocean Research Institute",
       "National Kaohsiung University of Science and Technology"
-    ]
+    ],
+    "presentation": "TuBP.17"
   },
   {
     "id": "138",
@@ -1665,7 +1727,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.18",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -1677,7 +1739,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tubp_18",
     "affiliations": [
       "Zhejiang University"
-    ]
+    ],
+    "presentation": "TuBP.18"
   },
   {
     "id": "222",
@@ -1688,7 +1751,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.19",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -1700,7 +1763,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tubp_19",
     "affiliations": [
       "Technical University of Munich"
-    ]
+    ],
+    "presentation": "TuBP.19"
   },
   {
     "id": "362",
@@ -1712,7 +1776,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.20",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -1725,7 +1789,8 @@
     "affiliations": [
       "University College London",
       "University College of London"
-    ]
+    ],
+    "presentation": "TuBP.20"
   },
   {
     "id": "389",
@@ -1740,7 +1805,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.21",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -1753,7 +1818,8 @@
     "affiliations": [
       "Korea Institute of Ocean Science and Technology",
       "Korea Institute of Ocean Science & Technology"
-    ]
+    ],
+    "presentation": "TuBP.21"
   },
   {
     "id": "406",
@@ -1766,7 +1832,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.22",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -1781,7 +1847,8 @@
       "Hannam University",
       "Pusan National University",
       "Gachon University"
-    ]
+    ],
+    "presentation": "TuBP.22"
   },
   {
     "id": "300",
@@ -1792,7 +1859,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.23",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -1804,7 +1871,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tubp_23",
     "affiliations": [
       "Zhejiang University"
-    ]
+    ],
+    "presentation": "TuBP.23"
   },
   {
     "id": "45",
@@ -1818,7 +1886,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.24",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -1829,7 +1897,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tubp_24",
     "affiliations": [
       "Hoseo University"
-    ]
+    ],
+    "presentation": "TuBP.24"
   },
   {
     "id": "19",
@@ -1841,7 +1910,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.25",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -1852,7 +1921,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tubp_25",
     "affiliations": [
       "Hoseo University"
-    ]
+    ],
+    "presentation": "TuBP.25"
   },
   {
     "id": "28",
@@ -1863,7 +1933,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.26",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -1875,7 +1945,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tubp_26",
     "affiliations": [
       "Naval Undersea Warfare Center"
-    ]
+    ],
+    "presentation": "TuBP.26"
   },
   {
     "id": "75",
@@ -1885,7 +1956,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.27",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -1897,7 +1968,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tubp_27",
     "affiliations": [
       "Sejong University"
-    ]
+    ],
+    "presentation": "TuBP.27"
   },
   {
     "id": "180",
@@ -1908,7 +1980,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.28",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -1920,7 +1992,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tubp_28",
     "affiliations": [
       "University of Washington APL"
-    ]
+    ],
+    "presentation": "TuBP.28"
   },
   {
     "id": "115",
@@ -1930,7 +2003,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.29",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -1942,7 +2015,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tubp_29",
     "affiliations": [
       "Spokane Falls Community College"
-    ]
+    ],
+    "presentation": "TuBP.29"
   },
   {
     "id": "211",
@@ -1952,7 +2026,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.30",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -1964,7 +2038,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tubp_30",
     "affiliations": [
       "Cooperative Institute of Marine and Atmospheric Studies, University of Miami"
-    ]
+    ],
+    "presentation": "TuBP.30"
   },
   {
     "id": "84",
@@ -1976,7 +2051,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.31",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -1988,7 +2063,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tubp_31",
     "affiliations": [
       "Institute for Sea Studies Adm Paulo Moreira"
-    ]
+    ],
+    "presentation": "TuBP.31"
   },
   {
     "id": "133",
@@ -1999,7 +2075,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.32",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -2011,7 +2087,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tubp_32",
     "affiliations": [
       "Brigham Young University"
-    ]
+    ],
+    "presentation": "TuBP.32"
   },
   {
     "id": "512",
@@ -2025,7 +2102,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.33",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -2037,7 +2114,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tubp_33",
     "affiliations": [
       "Brigham Young University"
-    ]
+    ],
+    "presentation": "TuBP.33"
   },
   {
     "id": "612",
@@ -2050,7 +2128,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.34",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -2062,7 +2140,8 @@
     "affiliations": [
       "Monterey Bay Aquarium Research Institute",
       "MBARI"
-    ]
+    ],
+    "presentation": "TuBP.34"
   },
   {
     "id": "424",
@@ -2076,7 +2155,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.35",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -2089,7 +2168,8 @@
       "University of Ghana",
       "University of Rhode Island",
       "Monterey Bay Aquarium Research Institute"
-    ]
+    ],
+    "presentation": "TuBP.35"
   },
   {
     "id": "574",
@@ -2100,7 +2180,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.36",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -2112,7 +2192,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tubp_36",
     "affiliations": [
       "Monterey Bay Aquarium Research Institute"
-    ]
+    ],
+    "presentation": "TuBP.36"
   },
   {
     "id": "122",
@@ -2131,7 +2212,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.37",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -2145,7 +2226,8 @@
       "The University of Tokyo",
       "Southwest Forestry University",
       "China University of Petroleum-Beijing"
-    ]
+    ],
+    "presentation": "TuBP.37"
   },
   {
     "id": "313",
@@ -2159,7 +2241,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.38",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -2172,7 +2254,8 @@
     "affiliations": [
       "Western Kentucky University",
       "Mississippi State University"
-    ]
+    ],
+    "presentation": "TuBP.38"
   },
   {
     "id": "401",
@@ -2185,7 +2268,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.39",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -2197,7 +2280,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tubp_39",
     "affiliations": [
       "Kyushu Institute of Technology"
-    ]
+    ],
+    "presentation": "TuBP.39"
   },
   {
     "id": "91",
@@ -2210,7 +2294,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.40",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -2225,7 +2309,8 @@
       "NOAA, National Center for Coastal and Ocean Sciences",
       "UCSD, Scripps Institute of Oceanography",
       "University of California San Diego"
-    ]
+    ],
+    "presentation": "TuBP.40"
   },
   {
     "id": "587",
@@ -2236,7 +2321,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.41",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -2248,7 +2333,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tubp_41",
     "affiliations": [
       "Kyushu Institute of Technology"
-    ]
+    ],
+    "presentation": "TuBP.41"
   },
   {
     "id": "194",
@@ -2261,7 +2347,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.42",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -2274,7 +2360,8 @@
     "affiliations": [
       "Kyushu Institute of Technology",
       "Dronacharya Group of Instituitions"
-    ]
+    ],
+    "presentation": "TuBP.42"
   },
   {
     "id": "33",
@@ -2285,7 +2372,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.43",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -2298,7 +2385,8 @@
     "affiliations": [
       "Havoc, Northeastern University",
       "Northeastern University"
-    ]
+    ],
+    "presentation": "TuBP.43"
   },
   {
     "id": "254",
@@ -2309,7 +2397,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.44",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -2321,7 +2409,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tubp_44",
     "affiliations": [
       "University of Michigan"
-    ]
+    ],
+    "presentation": "TuBP.44"
   },
   {
     "id": "348",
@@ -2333,7 +2422,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.45",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -2347,7 +2436,8 @@
       "Massachusetts Institute of Technology",
       "Charles Darwin Foundation",
       "MIT"
-    ]
+    ],
+    "presentation": "TuBP.45"
   },
   {
     "id": "339",
@@ -2358,7 +2448,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.46",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -2370,7 +2460,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tubp_46",
     "affiliations": [
       "KAIST"
-    ]
+    ],
+    "presentation": "TuBP.46"
   },
   {
     "id": "182",
@@ -2383,7 +2474,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.47",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -2395,7 +2486,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tubp_47",
     "affiliations": [
       "Sony Computer Science Laboratories, Inc"
-    ]
+    ],
+    "presentation": "TuBP.47"
   },
   {
     "id": "257",
@@ -2406,7 +2498,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.48",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -2419,7 +2511,8 @@
     "affiliations": [
       "Franklin W. Olin College of Engineering",
       "Olin College of Engineering"
-    ]
+    ],
+    "presentation": "TuBP.48"
   },
   {
     "id": "498",
@@ -2438,7 +2531,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.49",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -2453,7 +2546,8 @@
       "Monterey Bay Aquarium Research Institute (MBARI)",
       "MBARI",
       "Monterey Bay Aquarium Research Insitute"
-    ]
+    ],
+    "presentation": "TuBP.49"
   },
   {
     "id": "212",
@@ -2482,7 +2576,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.50",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -2499,7 +2593,8 @@
       "Aix Marseille Univ, CNRS, CPPM, 13288, Marseille, France",
       "Ifremer, 83507 La Seyne Sur Mer, France",
       "Universté Côte d’Azur, CNRS, IRD, OCA, Geoazur, Nice, France"
-    ]
+    ],
+    "presentation": "TuBP.50"
   },
   {
     "id": "78",
@@ -2517,7 +2612,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.51",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -2532,7 +2627,8 @@
       "IFREMER",
       "University Jean Monnet - Saint-Etienne, LGL-TPE",
       "Underwater Systems Department Ifremer French Oceanographic Fleet, Centre Mediteranée"
-    ]
+    ],
+    "presentation": "TuBP.51"
   },
   {
     "id": "88",
@@ -2547,7 +2643,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.52",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -2561,7 +2657,8 @@
       "IFREMER",
       "University of Perpignan, UMR 5110 CEFREM",
       "Underwater Systems Department Ifremer French Oceanographic Fleet, Centre Mediteranée"
-    ]
+    ],
+    "presentation": "TuBP.52"
   },
   {
     "id": "379",
@@ -2581,7 +2678,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.53",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -2592,7 +2689,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tubp_53",
     "affiliations": [
       "Woods Hole Oceanographic Institution"
-    ]
+    ],
+    "presentation": "TuBP.53"
   },
   {
     "id": "11",
@@ -2610,7 +2708,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.54",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -2622,7 +2720,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tubp_54",
     "affiliations": [
       "Woods Hole Oceanographic Institution"
-    ]
+    ],
+    "presentation": "TuBP.54"
   },
   {
     "id": "309",
@@ -2637,7 +2736,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.55",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -2651,7 +2750,8 @@
       "Aix Marseille Université, Université De Toulon, CNRS, IRD, MIO, Marseille, France",
       "Division Technique De l'INSU, UAR CNRS 855, La Seyne Sur Mer, France",
       "DT-INSU, CNRS"
-    ]
+    ],
+    "presentation": "TuBP.55"
   },
   {
     "id": "83",
@@ -2670,7 +2770,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.56",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -2686,7 +2786,8 @@
       "Laboratoire Des Sciences Du Climat Et De l'Environnement (LSCE)",
       "DT-INSU, CNRS",
       "Division Technique De l'INSU, UAR CNRS 855, La Seyne Sur Mer, France"
-    ]
+    ],
+    "presentation": "TuBP.56"
   },
   {
     "id": "312",
@@ -2699,7 +2800,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.57",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -2711,7 +2812,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tubp_57",
     "affiliations": [
       "DeepGreen Solutions"
-    ]
+    ],
+    "presentation": "TuBP.57"
   },
   {
     "id": "473",
@@ -2722,7 +2824,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.58",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -2734,7 +2836,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tubp_58",
     "affiliations": [
       "RoboNation, Inc"
-    ]
+    ],
+    "presentation": "TuBP.58"
   },
   {
     "id": "127",
@@ -2757,7 +2860,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.59",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -2776,7 +2879,8 @@
       "ADS Biodiversidad",
       "University of Illinois",
       "Consejo Superior De Investigaciones Cientificas (CSIC)"
-    ]
+    ],
+    "presentation": "TuBP.59"
   },
   {
     "id": "469",
@@ -2789,7 +2893,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.60",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -2802,7 +2906,8 @@
       "Florida Institute of Technology",
       "Florida Tech",
       "Naval Undersea Warfare Center Division Newport RI"
-    ]
+    ],
+    "presentation": "TuBP.60"
   },
   {
     "id": "304",
@@ -2812,7 +2917,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.61",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -2824,7 +2929,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tubp_61",
     "affiliations": [
       "National Center for Ecological Analysis and Synthesis"
-    ]
+    ],
+    "presentation": "TuBP.61"
   },
   {
     "id": "201",
@@ -2840,7 +2946,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.62",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -2856,7 +2962,8 @@
       "DT-INSU, CNRS",
       "Division Technique De l'INSU, UAR CNRS 855, La Seyne Sur Mer, France",
       "CNRS"
-    ]
+    ],
+    "presentation": "TuBP.62"
   },
   {
     "id": "221",
@@ -2872,7 +2979,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.63",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -2885,7 +2992,8 @@
       "Woods Hole Oceanographic Institution",
       "University of New Hampshire",
       "Otterworks LLC"
-    ]
+    ],
+    "presentation": "TuBP.63"
   },
   {
     "id": "278",
@@ -2897,7 +3005,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.64",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -2911,7 +3019,8 @@
       "MBARI",
       "Monterey Bay Aquarium Research Institute, MBARI",
       "Monterey Bay Aquarium Research Institute (MBARI)"
-    ]
+    ],
+    "presentation": "TuBP.64"
   },
   {
     "id": "353",
@@ -2932,7 +3041,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.65",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -2946,7 +3055,8 @@
       "MBARI",
       "Monterey Bay Aquarium Research Institute",
       "Monterey Aquarium Research Institute"
-    ]
+    ],
+    "presentation": "TuBP.65"
   },
   {
     "id": "458",
@@ -2958,7 +3068,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.66",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -2971,7 +3081,8 @@
     "affiliations": [
       "MIT Sea Grant",
       "Department of Mechanical Engineering, Massachusetts Institute of Technology"
-    ]
+    ],
+    "presentation": "TuBP.66"
   },
   {
     "id": "475",
@@ -2990,7 +3101,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.67",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -3005,7 +3116,8 @@
       "Monterey Bay Aquarium Research Institute (MBARI)",
       "MBARI",
       "University of California, Berkeley"
-    ]
+    ],
+    "presentation": "TuBP.67"
   },
   {
     "id": "184",
@@ -3017,7 +3129,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.68",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -3029,7 +3141,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_2.html#tubp_68",
     "affiliations": [
       "University of Southern Denmark"
-    ]
+    ],
+    "presentation": "TuBP.68"
   },
   {
     "id": "318",
@@ -3043,7 +3156,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.69",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -3056,7 +3169,8 @@
     "affiliations": [
       "Naval Information Warfare Center, Pacific",
       "Naval Information Warfare Center, Pacfic"
-    ]
+    ],
+    "presentation": "TuBP.69"
   },
   {
     "id": "5",
@@ -3068,7 +3182,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.70",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -3082,7 +3196,8 @@
       "Korea Research Institute of Ships and Ocean Engineering",
       "Korea Research Institute of Ships & Ocean Engineering",
       "Hancom Inspace"
-    ]
+    ],
+    "presentation": "TuBP.70"
   },
   {
     "id": "107",
@@ -3095,7 +3210,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.71",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -3108,7 +3223,8 @@
     "affiliations": [
       "ORISE | Scripps Institution of Oceanography, UC San Diego",
       "Pacific Northwest National Laboratory"
-    ]
+    ],
+    "presentation": "TuBP.71"
   },
   {
     "id": "188",
@@ -3122,7 +3238,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.72",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -3136,7 +3252,8 @@
       "Univ Brest, Ifremer, BEEP, 29280, Plouzané, France",
       "Division Technique De l'INSU, UAR CNRS 855, La Seyne Sur Mer, France",
       "DT-INSU, CNRS"
-    ]
+    ],
+    "presentation": "TuBP.72"
   },
   {
     "id": "341",
@@ -3151,7 +3268,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Tuesday",
-    "code": "TuBP.73",
+    "code": "TuBP",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -3166,7 +3283,8 @@
       "Florida Tech",
       "Severn Matrine Technologies",
       "Severn Marine Technologies"
-    ]
+    ],
+    "presentation": "TuBP.73"
   },
   {
     "id": "253",
@@ -3177,7 +3295,7 @@
     ],
     "type": "Student Poster",
     "session": "Student Poster Competition - Tuesday",
-    "code": "TuB10.1",
+    "code": "TuB10",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-Serra Ballroom",
@@ -3190,7 +3308,8 @@
     "affiliations": [
       "Iowa State University"
     ],
-    "poster": "WeC10.1 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom"
+    "poster": "WeC10.1 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom",
+    "presentation": "TuB10.1"
   },
   {
     "id": "286",
@@ -3201,7 +3320,7 @@
     ],
     "type": "Student Poster",
     "session": "Student Poster Competition - Tuesday",
-    "code": "TuB10.2",
+    "code": "TuB10",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-Serra Ballroom",
@@ -3214,7 +3333,8 @@
     "affiliations": [
       "Stevens Institute of Technology"
     ],
-    "poster": "WeC10.2 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom"
+    "poster": "WeC10.2 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom",
+    "presentation": "TuB10.2"
   },
   {
     "id": "121",
@@ -3230,7 +3350,7 @@
     ],
     "type": "Student Poster",
     "session": "Student Poster Competition - Tuesday",
-    "code": "TuB10.3",
+    "code": "TuB10",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-Serra Ballroom",
@@ -3244,7 +3364,8 @@
       "Johns Hopkins University Applied Physics Lab",
       "Johns Hopkins University"
     ],
-    "poster": "WeC10.3 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom"
+    "poster": "WeC10.3 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom",
+    "presentation": "TuB10.3"
   },
   {
     "id": "568",
@@ -3256,7 +3377,7 @@
     ],
     "type": "Student Poster",
     "session": "Student Poster Competition - Tuesday",
-    "code": "TuB10.4",
+    "code": "TuB10",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-Serra Ballroom",
@@ -3271,7 +3392,8 @@
       "MIT Sea Grant",
       "Department of Mechanical Engineering, Massachusetts Institute of Technology"
     ],
-    "poster": "WeC10.4 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom"
+    "poster": "WeC10.4 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom",
+    "presentation": "TuB10.4"
   },
   {
     "id": "371",
@@ -3283,7 +3405,7 @@
     ],
     "type": "Student Poster",
     "session": "Student Poster Competition - Tuesday",
-    "code": "TuB10.5",
+    "code": "TuB10",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-Serra Ballroom",
@@ -3297,7 +3419,8 @@
       "KAIST",
       "Kongju National University"
     ],
-    "poster": "WeC10.5 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom"
+    "poster": "WeC10.5 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom",
+    "presentation": "TuB10.5"
   },
   {
     "id": "402",
@@ -3308,7 +3431,7 @@
     ],
     "type": "Student Poster",
     "session": "Student Poster Competition - Tuesday",
-    "code": "TuB10.6",
+    "code": "TuB10",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-Serra Ballroom",
@@ -3322,7 +3445,8 @@
       "UNSW",
       "UNSW Sydney"
     ],
-    "poster": "WeC10.6 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom"
+    "poster": "WeC10.6 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom",
+    "presentation": "TuB10.6"
   },
   {
     "id": "228",
@@ -3334,7 +3458,7 @@
     ],
     "type": "Student Poster",
     "session": "Student Poster Competition - Tuesday",
-    "code": "TuB10.7",
+    "code": "TuB10",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-Serra Ballroom",
@@ -3347,7 +3471,8 @@
     "affiliations": [
       "University of Rhode Island"
     ],
-    "poster": "WeC10.7 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom"
+    "poster": "WeC10.7 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom",
+    "presentation": "TuB10.7"
   },
   {
     "id": "202",
@@ -3358,7 +3483,7 @@
     ],
     "type": "Student Poster",
     "session": "Student Poster Competition - Tuesday",
-    "code": "TuB10.8",
+    "code": "TuB10",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-Serra Ballroom",
@@ -3371,7 +3496,8 @@
     "affiliations": [
       "Kyungpook National University"
     ],
-    "poster": "WeC10.8 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom"
+    "poster": "WeC10.8 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom",
+    "presentation": "TuB10.8"
   },
   {
     "id": "499",
@@ -3385,7 +3511,7 @@
     ],
     "type": "Student Poster",
     "session": "Student Poster Competition - Tuesday",
-    "code": "TuB10.9",
+    "code": "TuB10",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-Serra Ballroom",
@@ -3398,7 +3524,8 @@
     "affiliations": [
       "University of Michigan"
     ],
-    "poster": "WeC10.9 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom"
+    "poster": "WeC10.9 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom",
+    "presentation": "TuB10.9"
   },
   {
     "id": "130",
@@ -3410,7 +3537,7 @@
     ],
     "type": "Student Poster",
     "session": "Student Poster Competition - Tuesday",
-    "code": "TuB10.10",
+    "code": "TuB10",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-Serra Ballroom",
@@ -3423,7 +3550,8 @@
     "affiliations": [
       "Seoul National University"
     ],
-    "poster": "WeC10.10 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom"
+    "poster": "WeC10.10 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom",
+    "presentation": "TuB10.10"
   },
   {
     "id": "533",
@@ -3436,7 +3564,7 @@
     ],
     "type": "Student Poster",
     "session": "Student Poster Competition - Tuesday",
-    "code": "TuB10.11",
+    "code": "TuB10",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-Serra Ballroom",
@@ -3451,7 +3579,8 @@
       "University of Hawai at Manoa",
       "Naval Postgraduate School"
     ],
-    "poster": "WeC10.11 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom"
+    "poster": "WeC10.11 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom",
+    "presentation": "TuB10.11"
   },
   {
     "id": "116",
@@ -3463,7 +3592,7 @@
     ],
     "type": "Student Poster",
     "session": "Student Poster Competition - Tuesday",
-    "code": "TuB10.12",
+    "code": "TuB10",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-Serra Ballroom",
@@ -3477,7 +3606,8 @@
       "The University of Tokyo",
       "University of Hawaii"
     ],
-    "poster": "WeC10.12 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom"
+    "poster": "WeC10.12 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom",
+    "presentation": "TuB10.12"
   },
   {
     "id": "387",
@@ -3490,7 +3620,7 @@
     ],
     "type": "Student Poster",
     "session": "Student Poster Competition - Tuesday",
-    "code": "TuB10.13",
+    "code": "TuB10",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-Serra Ballroom",
@@ -3503,7 +3633,8 @@
     "affiliations": [
       "University of Rhode Island"
     ],
-    "poster": "WeC10.13 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom"
+    "poster": "WeC10.13 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom",
+    "presentation": "TuB10.13"
   },
   {
     "id": "547",
@@ -3516,7 +3647,7 @@
     ],
     "type": "Student Poster",
     "session": "Student Poster Competition - Tuesday",
-    "code": "TuB10.14",
+    "code": "TuB10",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-Serra Ballroom",
@@ -3530,7 +3661,8 @@
       "Olin College of Engineering",
       "Woods Hole Oceanographic Institution"
     ],
-    "poster": "WeC10.14 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom"
+    "poster": "WeC10.14 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom",
+    "presentation": "TuB10.14"
   },
   {
     "id": "226",
@@ -3546,7 +3678,7 @@
     ],
     "type": "Student Poster",
     "session": "Student Poster Competition - Tuesday",
-    "code": "TuB10.15",
+    "code": "TuB10",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-Serra Ballroom",
@@ -3559,7 +3691,8 @@
     "affiliations": [
       "Brigham Young University"
     ],
-    "poster": "WeC10.15 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom"
+    "poster": "WeC10.15 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom",
+    "presentation": "TuB10.15"
   },
   {
     "id": "255",
@@ -3570,7 +3703,7 @@
     ],
     "type": "Student Poster",
     "session": "Student Poster Competition - Tuesday",
-    "code": "TuB10.16",
+    "code": "TuB10",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-Serra Ballroom",
@@ -3583,7 +3716,8 @@
     "affiliations": [
       "Virginia Tech"
     ],
-    "poster": "WeC10.16 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom"
+    "poster": "WeC10.16 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom",
+    "presentation": "TuB10.16"
   },
   {
     "id": "230",
@@ -3597,7 +3731,7 @@
     ],
     "type": "Student Poster",
     "session": "Student Poster Competition - Tuesday",
-    "code": "TuB10.17",
+    "code": "TuB10",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-Serra Ballroom",
@@ -3611,7 +3745,8 @@
       "Brigham Young University",
       "Naval Postgraduate School"
     ],
-    "poster": "WeC10.17 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom"
+    "poster": "WeC10.17 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom",
+    "presentation": "TuB10.17"
   },
   {
     "id": "338",
@@ -3625,7 +3760,7 @@
     ],
     "type": "Student Poster",
     "session": "Student Poster Competition - Tuesday",
-    "code": "TuB10.18",
+    "code": "TuB10",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-Serra Ballroom",
@@ -3638,7 +3773,8 @@
     "affiliations": [
       "Florida International University"
     ],
-    "poster": "WeC10.18 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom"
+    "poster": "WeC10.18 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom",
+    "presentation": "TuB10.18"
   },
   {
     "id": "515",
@@ -3651,7 +3787,7 @@
     ],
     "type": "Student Poster",
     "session": "Student Poster Competition - Tuesday",
-    "code": "TuB10.19",
+    "code": "TuB10",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-Serra Ballroom",
@@ -3664,7 +3800,8 @@
     "affiliations": [
       "Florida Atlantic University"
     ],
-    "poster": "WeC10.19 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom"
+    "poster": "WeC10.19 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom",
+    "presentation": "TuB10.19"
   },
   {
     "id": "441",
@@ -3677,7 +3814,7 @@
     ],
     "type": "Student Poster",
     "session": "Student Poster Competition - Tuesday",
-    "code": "TuB10.20",
+    "code": "TuB10",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-Serra Ballroom",
@@ -3690,7 +3827,8 @@
     "affiliations": [
       "Rutgers University"
     ],
-    "poster": "WeC10.20 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom"
+    "poster": "WeC10.20 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom",
+    "presentation": "TuB10.20"
   },
   {
     "id": "261",
@@ -3706,7 +3844,7 @@
     ],
     "type": "Student Poster",
     "session": "Student Poster Competition - Tuesday",
-    "code": "TuB10.21",
+    "code": "TuB10",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-Serra Ballroom",
@@ -3723,7 +3861,8 @@
       "Cal Poly",
       "California Polytechnic State University"
     ],
-    "poster": "WeC10.21 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom"
+    "poster": "WeC10.21 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom",
+    "presentation": "TuB10.21"
   },
   {
     "id": "577",
@@ -3737,7 +3876,7 @@
     ],
     "type": "Student Poster",
     "session": "Student Poster Competition - Tuesday",
-    "code": "TuB10.22",
+    "code": "TuB10",
     "date": "2026-09-22",
     "time": "15:30–17:00",
     "room": "Center-Serra Ballroom",
@@ -3751,7 +3890,8 @@
       "Stanford University",
       "Stanford Univeristy"
     ],
-    "poster": "WeC10.22 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom"
+    "poster": "WeC10.22 · Wed, Sep 23 · 15:30–17:00 · Center-Serra Ballroom",
+    "presentation": "TuB10.22"
   },
   {
     "id": "87",
@@ -3765,7 +3905,7 @@
     ],
     "type": "Oral",
     "session": "T05-I Communications: Waveforms & Modulation",
-    "code": "WeA4.1",
+    "code": "WeA4",
     "date": "2026-09-23",
     "time": "08:30–08:45",
     "room": "Hotel-Ironwood",
@@ -3778,7 +3918,8 @@
     "affiliations": [
       "DLR",
       "German Aerospace Center (DLR)"
-    ]
+    ],
+    "presentation": "WeA4.1"
   },
   {
     "id": "438",
@@ -3789,7 +3930,7 @@
     ],
     "type": "Oral",
     "session": "T05-I Communications: Waveforms & Modulation",
-    "code": "WeA4.2",
+    "code": "WeA4",
     "date": "2026-09-23",
     "time": "08:45–09:00",
     "room": "Hotel-Ironwood",
@@ -3799,7 +3940,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wea4_02",
     "affiliations": [
       "ENSTA"
-    ]
+    ],
+    "presentation": "WeA4.2"
   },
   {
     "id": "476",
@@ -3810,7 +3952,7 @@
     ],
     "type": "Oral",
     "session": "T05-I Communications: Waveforms & Modulation",
-    "code": "WeA4.3",
+    "code": "WeA4",
     "date": "2026-09-23",
     "time": "09:00–09:15",
     "room": "Hotel-Ironwood",
@@ -3821,7 +3963,8 @@
     "affiliations": [
       "IIT Delhi",
       "University of Iowa"
-    ]
+    ],
+    "presentation": "WeA4.3"
   },
   {
     "id": "434",
@@ -3834,7 +3977,7 @@
     ],
     "type": "Oral",
     "session": "T05-I Communications: Waveforms & Modulation",
-    "code": "WeA4.4",
+    "code": "WeA4",
     "date": "2026-09-23",
     "time": "09:15–09:30",
     "room": "Hotel-Ironwood",
@@ -3847,7 +3990,8 @@
     "affiliations": [
       "Virginia Tech National Security Institute",
       "Virginia Tech"
-    ]
+    ],
+    "presentation": "WeA4.4"
   },
   {
     "id": "548",
@@ -3863,7 +4007,7 @@
     ],
     "type": "Oral",
     "session": "T05-I Communications: Waveforms & Modulation",
-    "code": "WeA4.5",
+    "code": "WeA4",
     "date": "2026-09-23",
     "time": "09:30–09:45",
     "room": "Hotel-Ironwood",
@@ -3875,7 +4019,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wea4_05",
     "affiliations": [
       "Virginia Tech National Security Institute"
-    ]
+    ],
+    "presentation": "WeA4.5"
   },
   {
     "id": "155",
@@ -3886,7 +4031,7 @@
     ],
     "type": "Oral",
     "session": "T03-II Navigation & Control: Estimation & Sensor Fusion",
-    "code": "WeA5.1",
+    "code": "WeA5",
     "date": "2026-09-23",
     "time": "08:30–08:45",
     "room": "Hotel-Redwood",
@@ -3898,7 +4043,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wea5_01",
     "affiliations": [
       "University of Haifa"
-    ]
+    ],
+    "presentation": "WeA5.1"
   },
   {
     "id": "145",
@@ -3910,7 +4056,7 @@
     ],
     "type": "Oral",
     "session": "T03-II Navigation & Control: Estimation & Sensor Fusion",
-    "code": "WeA5.2",
+    "code": "WeA5",
     "date": "2026-09-23",
     "time": "08:45–09:00",
     "room": "Hotel-Redwood",
@@ -3921,7 +4067,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wea5_02",
     "affiliations": [
       "University of Haifa"
-    ]
+    ],
+    "presentation": "WeA5.2"
   },
   {
     "id": "150",
@@ -3932,7 +4079,7 @@
     ],
     "type": "Oral",
     "session": "T03-II Navigation & Control: Estimation & Sensor Fusion",
-    "code": "WeA5.3",
+    "code": "WeA5",
     "date": "2026-09-23",
     "time": "09:00–09:15",
     "room": "Hotel-Redwood",
@@ -3945,7 +4092,8 @@
     "affiliations": [
       "Haifa University",
       "University of Haifa"
-    ]
+    ],
+    "presentation": "WeA5.3"
   },
   {
     "id": "134",
@@ -3958,7 +4106,7 @@
     ],
     "type": "Oral",
     "session": "T03-II Navigation & Control: Estimation & Sensor Fusion",
-    "code": "WeA5.4",
+    "code": "WeA5",
     "date": "2026-09-23",
     "time": "09:15–09:30",
     "room": "Hotel-Redwood",
@@ -3970,7 +4118,8 @@
       "University of Haifa",
       "University of Haifa, Israel",
       "Haifa University"
-    ]
+    ],
+    "presentation": "WeA5.4"
   },
   {
     "id": "366",
@@ -3982,7 +4131,7 @@
     ],
     "type": "Oral",
     "session": "T03-II Navigation & Control: Estimation & Sensor Fusion",
-    "code": "WeA5.5",
+    "code": "WeA5",
     "date": "2026-09-23",
     "time": "09:30–09:45",
     "room": "Hotel-Redwood",
@@ -3993,7 +4142,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wea5_05",
     "affiliations": [
       "University of Michigan"
-    ]
+    ],
+    "presentation": "WeA5.5"
   },
   {
     "id": "231",
@@ -4004,7 +4154,7 @@
     ],
     "type": "Oral",
     "session": "T03-II Navigation & Control: Estimation & Sensor Fusion",
-    "code": "WeA5.6",
+    "code": "WeA5",
     "date": "2026-09-23",
     "time": "09:45–10:00",
     "room": "Hotel-Redwood",
@@ -4017,7 +4167,8 @@
     "affiliations": [
       "Yeungnam University",
       "Yeungnam Universtiy"
-    ]
+    ],
+    "presentation": "WeA5.6"
   },
   {
     "id": "118",
@@ -4037,7 +4188,7 @@
     ],
     "type": "Oral",
     "session": "T07-I Ocean AI & Data: Modeling & Geospatial Analysis",
-    "code": "WeA6.1",
+    "code": "WeA6",
     "date": "2026-09-23",
     "time": "08:30–08:45",
     "room": "Hotel-Cottonwood",
@@ -4056,7 +4207,8 @@
       "Lynker Technologies",
       "NOAA/NOS/US IOOS",
       "Southern California Coastal Water Research Project (SCCWRP)"
-    ]
+    ],
+    "presentation": "WeA6.1"
   },
   {
     "id": "500",
@@ -4067,7 +4219,7 @@
     ],
     "type": "Oral",
     "session": "T07-I Ocean AI & Data: Modeling & Geospatial Analysis",
-    "code": "WeA6.2",
+    "code": "WeA6",
     "date": "2026-09-23",
     "time": "08:45–09:00",
     "room": "Hotel-Cottonwood",
@@ -4078,7 +4230,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wea6_02",
     "affiliations": [
       "Massachusetts Institute of Technology"
-    ]
+    ],
+    "presentation": "WeA6.2"
   },
   {
     "id": "391",
@@ -4090,7 +4243,7 @@
     ],
     "type": "Oral",
     "session": "T07-I Ocean AI & Data: Modeling & Geospatial Analysis",
-    "code": "WeA6.3",
+    "code": "WeA6",
     "date": "2026-09-23",
     "time": "09:00–09:15",
     "room": "Hotel-Cottonwood",
@@ -4103,7 +4256,8 @@
     "affiliations": [
       "Worcester Polytechnic Institute",
       "Worcester Polytechnic Inst"
-    ]
+    ],
+    "presentation": "WeA6.3"
   },
   {
     "id": "193",
@@ -4118,7 +4272,7 @@
     ],
     "type": "Oral",
     "session": "T07-I Ocean AI & Data: Modeling & Geospatial Analysis",
-    "code": "WeA6.4",
+    "code": "WeA6",
     "date": "2026-09-23",
     "time": "09:15–09:30",
     "room": "Hotel-Cottonwood",
@@ -4132,7 +4286,8 @@
       "Soka University",
       "Northwest Pacific Region Environmental Cooperation (NPEC)",
       "3Manazuru Marine Center for Environmental Research and Education, Yokohama National University"
-    ]
+    ],
+    "presentation": "WeA6.4"
   },
   {
     "id": "163",
@@ -4146,7 +4301,7 @@
     ],
     "type": "Oral",
     "session": "T07-I Ocean AI & Data: Modeling & Geospatial Analysis",
-    "code": "WeA6.5",
+    "code": "WeA6",
     "date": "2026-09-23",
     "time": "09:30–09:45",
     "room": "Hotel-Cottonwood",
@@ -4161,7 +4316,8 @@
       "NOAA",
       "NOAA NBS, Ocean Associates Inc",
       "University of New Hampshire"
-    ]
+    ],
+    "presentation": "WeA6.5"
   },
   {
     "id": "400",
@@ -4173,7 +4329,7 @@
     ],
     "type": "Oral",
     "session": "T07-I Ocean AI & Data: Modeling & Geospatial Analysis",
-    "code": "WeA6.6",
+    "code": "WeA6",
     "date": "2026-09-23",
     "time": "09:45–10:00",
     "room": "Hotel-Cottonwood",
@@ -4185,7 +4341,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wea6_06",
     "affiliations": [
       "The University of Tokyo"
-    ]
+    ],
+    "presentation": "WeA6.6"
   },
   {
     "id": "382",
@@ -4196,7 +4353,7 @@
     ],
     "type": "Oral",
     "session": "T04-II Sonar & Acoustics: Arrays & Measurement",
-    "code": "WeA7.1",
+    "code": "WeA7",
     "date": "2026-09-23",
     "time": "08:30–08:45",
     "room": "Hotel-Bonsai I",
@@ -4209,7 +4366,8 @@
     "affiliations": [
       "Naval Undersea Warfare Center Division Newport",
       "NUWC Newport"
-    ]
+    ],
+    "presentation": "WeA7.1"
   },
   {
     "id": "527",
@@ -4223,7 +4381,7 @@
     ],
     "type": "Oral",
     "session": "T04-II Sonar & Acoustics: Arrays & Measurement",
-    "code": "WeA7.2",
+    "code": "WeA7",
     "date": "2026-09-23",
     "time": "08:45–09:00",
     "room": "Hotel-Bonsai I",
@@ -4237,7 +4395,8 @@
       "Korea Research Institute of Ships and Ocean Engineering",
       "KRISO",
       "LIG Defense & Aerospace"
-    ]
+    ],
+    "presentation": "WeA7.2"
   },
   {
     "id": "558",
@@ -4250,7 +4409,7 @@
     ],
     "type": "Oral",
     "session": "T04-II Sonar & Acoustics: Arrays & Measurement",
-    "code": "WeA7.3",
+    "code": "WeA7",
     "date": "2026-09-23",
     "time": "09:00–09:15",
     "room": "Hotel-Bonsai I",
@@ -4263,7 +4422,8 @@
     "affiliations": [
       "Pine Crest High School",
       "Florida Atlantic University"
-    ]
+    ],
+    "presentation": "WeA7.3"
   },
   {
     "id": "519",
@@ -4276,7 +4436,7 @@
     ],
     "type": "Oral",
     "session": "T04-II Sonar & Acoustics: Arrays & Measurement",
-    "code": "WeA7.4",
+    "code": "WeA7",
     "date": "2026-09-23",
     "time": "09:15–09:30",
     "room": "Hotel-Bonsai I",
@@ -4288,7 +4448,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wea7_04",
     "affiliations": [
       "Northeastern University"
-    ]
+    ],
+    "presentation": "WeA7.4"
   },
   {
     "id": "59",
@@ -4300,7 +4461,7 @@
     ],
     "type": "Oral",
     "session": "T04-II Sonar & Acoustics: Arrays & Measurement",
-    "code": "WeA7.5",
+    "code": "WeA7",
     "date": "2026-09-23",
     "time": "09:30–09:45",
     "room": "Hotel-Bonsai I",
@@ -4312,7 +4473,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wea7_05",
     "affiliations": [
       "EvoLogics GmbH"
-    ]
+    ],
+    "presentation": "WeA7.5"
   },
   {
     "id": "634",
@@ -4328,7 +4490,7 @@
     ],
     "type": "Oral",
     "session": "T04-II Sonar & Acoustics: Arrays & Measurement",
-    "code": "WeA7.6",
+    "code": "WeA7",
     "date": "2026-09-23",
     "time": "09:45–10:00",
     "room": "Hotel-Bonsai I",
@@ -4341,7 +4503,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wea7_06",
     "affiliations": [
       "Brazilian Navy Research Institute"
-    ]
+    ],
+    "presentation": "WeA7.6"
   },
   {
     "id": "350",
@@ -4363,7 +4526,7 @@
     ],
     "type": "Oral",
     "session": "T09-I Acoustic Monitoring: Soundscapes & Bioacoustics",
-    "code": "WeA8.1",
+    "code": "WeA8",
     "date": "2026-09-23",
     "time": "08:30–08:45",
     "room": "Center-Colton I",
@@ -4383,7 +4546,8 @@
       "Monterey Bay National Marine Sanctuary, NOAA",
       "Cascadia Research Collective",
       "Stanford University"
-    ]
+    ],
+    "presentation": "WeA8.1"
   },
   {
     "id": "385",
@@ -4395,7 +4559,7 @@
     ],
     "type": "Oral",
     "session": "T09-I Acoustic Monitoring: Soundscapes & Bioacoustics",
-    "code": "WeA8.2",
+    "code": "WeA8",
     "date": "2026-09-23",
     "time": "08:45–09:00",
     "room": "Center-Colton I",
@@ -4407,7 +4571,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wea8_02",
     "affiliations": [
       "SeeByte Ltd"
-    ]
+    ],
+    "presentation": "WeA8.2"
   },
   {
     "id": "509",
@@ -4418,7 +4583,7 @@
     ],
     "type": "Oral",
     "session": "T09-I Acoustic Monitoring: Soundscapes & Bioacoustics",
-    "code": "WeA8.3",
+    "code": "WeA8",
     "date": "2026-09-23",
     "time": "09:00–09:15",
     "room": "Center-Colton I",
@@ -4430,7 +4595,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wea8_03",
     "affiliations": [
       "Naval Postgraduate School"
-    ]
+    ],
+    "presentation": "WeA8.3"
   },
   {
     "id": "154",
@@ -4442,7 +4608,7 @@
     ],
     "type": "Oral",
     "session": "T09-I Acoustic Monitoring: Soundscapes & Bioacoustics",
-    "code": "WeA8.4",
+    "code": "WeA8",
     "date": "2026-09-23",
     "time": "09:15–09:30",
     "room": "Center-Colton I",
@@ -4454,7 +4620,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wea8_04",
     "affiliations": [
       "Dalhousie University"
-    ]
+    ],
+    "presentation": "WeA8.4"
   },
   {
     "id": "554",
@@ -4471,7 +4638,7 @@
     ],
     "type": "Oral",
     "session": "T09-I Acoustic Monitoring: Soundscapes & Bioacoustics",
-    "code": "WeA8.5",
+    "code": "WeA8",
     "date": "2026-09-23",
     "time": "09:30–09:45",
     "room": "Center-Colton I",
@@ -4487,7 +4654,8 @@
       "NIWC Pacific",
       "Department of Biology, Syracuse University, Syracuse, NY",
       "Ecole De Technologie Superieure"
-    ]
+    ],
+    "presentation": "WeA8.5"
   },
   {
     "id": "275",
@@ -4500,7 +4668,7 @@
     ],
     "type": "Oral",
     "session": "T10-II Ocean Environment: Physical Oceanography and Field Operations",
-    "code": "WeA9.1",
+    "code": "WeA9",
     "date": "2026-09-23",
     "time": "08:30–08:45",
     "room": "Center-Colton II",
@@ -4513,7 +4681,8 @@
     "affiliations": [
       "JAMSTEC",
       "Japan Agency for Marine-Earth Science and Technology"
-    ]
+    ],
+    "presentation": "WeA9.1"
   },
   {
     "id": "331",
@@ -4524,7 +4693,7 @@
     ],
     "type": "Oral",
     "session": "T10-II Ocean Environment: Physical Oceanography and Field Operations",
-    "code": "WeA9.2",
+    "code": "WeA9",
     "date": "2026-09-23",
     "time": "08:45–09:00",
     "room": "Center-Colton II",
@@ -4537,7 +4706,8 @@
     "affiliations": [
       "Nortek Group",
       "National Taiwan University"
-    ]
+    ],
+    "presentation": "WeA9.2"
   },
   {
     "id": "210",
@@ -4558,7 +4728,7 @@
     ],
     "type": "Oral",
     "session": "T10-II Ocean Environment: Physical Oceanography and Field Operations",
-    "code": "WeA9.3",
+    "code": "WeA9",
     "date": "2026-09-23",
     "time": "09:00–09:15",
     "room": "Center-Colton II",
@@ -4573,7 +4743,8 @@
       "WHOI",
       "LDEO",
       "Dynamic Gravity Systems"
-    ]
+    ],
+    "presentation": "WeA9.3"
   },
   {
     "id": "77",
@@ -4595,7 +4766,7 @@
     ],
     "type": "Oral",
     "session": "T10-II Ocean Environment: Physical Oceanography and Field Operations",
-    "code": "WeA9.4",
+    "code": "WeA9",
     "date": "2026-09-23",
     "time": "09:15–09:30",
     "room": "Center-Colton II",
@@ -4614,7 +4785,8 @@
       "Department of Computer Science Polytechnic Institute of Leiria",
       "ENIDH-Portuguese Maritime College",
       "Scanio Technologies"
-    ]
+    ],
+    "presentation": "WeA9.4"
   },
   {
     "id": "64",
@@ -4630,7 +4802,7 @@
     ],
     "type": "Oral",
     "session": "T11-I Marine Energy: Wave & Tidal Energy",
-    "code": "WeA10.1",
+    "code": "WeA10",
     "date": "2026-09-23",
     "time": "08:30–08:45",
     "room": "Center-Colton III",
@@ -4643,7 +4815,8 @@
       "Sandia National Laboratories",
       "National Laboratory of the Rockies",
       "Virginia Tech"
-    ]
+    ],
+    "presentation": "WeA10.1"
   },
   {
     "id": "303",
@@ -4655,7 +4828,7 @@
     ],
     "type": "Oral",
     "session": "T11-I Marine Energy: Wave & Tidal Energy",
-    "code": "WeA10.2",
+    "code": "WeA10",
     "date": "2026-09-23",
     "time": "08:45–09:00",
     "room": "Center-Colton III",
@@ -4667,7 +4840,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wea10_02",
     "affiliations": [
       "Texas A&M University"
-    ]
+    ],
+    "presentation": "WeA10.2"
   },
   {
     "id": "250",
@@ -4683,7 +4857,7 @@
     ],
     "type": "Oral",
     "session": "T11-I Marine Energy: Wave & Tidal Energy",
-    "code": "WeA10.3",
+    "code": "WeA10",
     "date": "2026-09-23",
     "time": "09:00–09:15",
     "room": "Center-Colton III",
@@ -4698,7 +4872,8 @@
       "Sandia National Laboratories",
       "AquaHarmonics, Inc",
       "Virginia Tech"
-    ]
+    ],
+    "presentation": "WeA10.3"
   },
   {
     "id": "545",
@@ -4711,7 +4886,7 @@
     ],
     "type": "Oral",
     "session": "T11-I Marine Energy: Wave & Tidal Energy",
-    "code": "WeA10.4",
+    "code": "WeA10",
     "date": "2026-09-23",
     "time": "09:15–09:30",
     "room": "Center-Colton III",
@@ -4722,7 +4897,8 @@
     "affiliations": [
       "Florida Atlantic University",
       "Naval Surface Warfare Center, Panama City Division"
-    ]
+    ],
+    "presentation": "WeA10.4"
   },
   {
     "id": "430",
@@ -4734,7 +4910,7 @@
     ],
     "type": "Oral",
     "session": "T11-I Marine Energy: Wave & Tidal Energy",
-    "code": "WeA10.5",
+    "code": "WeA10",
     "date": "2026-09-23",
     "time": "09:30–09:45",
     "room": "Center-Colton III",
@@ -4745,7 +4921,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wea10_05",
     "affiliations": [
       "Pacific Northwest National Laboratory"
-    ]
+    ],
+    "presentation": "WeA10.5"
   },
   {
     "id": "31",
@@ -4756,7 +4933,7 @@
     ],
     "type": "Oral",
     "session": "T12-II Policy & Society: Maritime Security",
-    "code": "WeB2.1",
+    "code": "WeB2",
     "date": "2026-09-23",
     "time": "13:30–13:45",
     "room": "Hotel-Bonsai II/III",
@@ -4769,7 +4946,8 @@
     "affiliations": [
       "Naval Postgraduate School",
       "Purdue University"
-    ]
+    ],
+    "presentation": "WeB2.1"
   },
   {
     "id": "329",
@@ -4780,7 +4958,7 @@
     ],
     "type": "Oral",
     "session": "T12-II Policy & Society: Maritime Security",
-    "code": "WeB2.2",
+    "code": "WeB2",
     "date": "2026-09-23",
     "time": "13:45–14:00",
     "room": "Hotel-Bonsai II/III",
@@ -4791,7 +4969,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#web2_02",
     "affiliations": [
       "Naval Postgraduate School"
-    ]
+    ],
+    "presentation": "WeB2.2"
   },
   {
     "id": "49",
@@ -4802,7 +4981,7 @@
     ],
     "type": "Oral",
     "session": "T12-II Policy & Society: Maritime Security",
-    "code": "WeB2.3",
+    "code": "WeB2",
     "date": "2026-09-23",
     "time": "14:00–14:15",
     "room": "Hotel-Bonsai II/III",
@@ -4815,7 +4994,8 @@
     "affiliations": [
       "TKMS ATLAS ELEKTRONIK GmbH",
       "German Aerospace Center (DLR)"
-    ]
+    ],
+    "presentation": "WeB2.3"
   },
   {
     "id": "149",
@@ -4826,7 +5006,7 @@
     ],
     "type": "Oral",
     "session": "T12-II Policy & Society: Maritime Security",
-    "code": "WeB2.4",
+    "code": "WeB2",
     "date": "2026-09-23",
     "time": "14:15–14:30",
     "room": "Hotel-Bonsai II/III",
@@ -4838,7 +5018,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#web2_04",
     "affiliations": [
       "Naval Postgraduate School"
-    ]
+    ],
+    "presentation": "WeB2.4"
   },
   {
     "id": "111",
@@ -4851,7 +5032,7 @@
     ],
     "type": "Oral",
     "session": "T12-II Policy & Society: Maritime Security",
-    "code": "WeB2.5",
+    "code": "WeB2",
     "date": "2026-09-23",
     "time": "14:30–14:45",
     "room": "Hotel-Bonsai II/III",
@@ -4863,7 +5044,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#web2_05",
     "affiliations": [
       "University of Southern Denmark"
-    ]
+    ],
+    "presentation": "WeB2.5"
   },
   {
     "id": "175",
@@ -4876,7 +5058,7 @@
     ],
     "type": "Oral",
     "session": "T01-II Autonomy: Software Architectures",
-    "code": "WeB4.1",
+    "code": "WeB4",
     "date": "2026-09-23",
     "time": "13:30–13:45",
     "room": "Hotel-Ironwood",
@@ -4888,7 +5070,8 @@
     "affiliations": [
       "Woods Hole Oceanographic Institution",
       "WHOI"
-    ]
+    ],
+    "presentation": "WeB4.1"
   },
   {
     "id": "530",
@@ -4899,7 +5082,7 @@
     ],
     "type": "Oral",
     "session": "T01-II Autonomy: Software Architectures",
-    "code": "WeB4.2",
+    "code": "WeB4",
     "date": "2026-09-23",
     "time": "13:45–14:00",
     "room": "Hotel-Ironwood",
@@ -4912,7 +5095,8 @@
     "affiliations": [
       "Beringia Marine, Inc",
       "Mission Robotics Inc"
-    ]
+    ],
+    "presentation": "WeB4.2"
   },
   {
     "id": "435",
@@ -4925,7 +5109,7 @@
     ],
     "type": "Oral",
     "session": "T01-II Autonomy: Software Architectures",
-    "code": "WeB4.3",
+    "code": "WeB4",
     "date": "2026-09-23",
     "time": "14:00–14:15",
     "room": "Hotel-Ironwood",
@@ -4936,7 +5120,8 @@
     "affiliations": [
       "WHOI",
       "Woods Hole Oceanographic Institution"
-    ]
+    ],
+    "presentation": "WeB4.3"
   },
   {
     "id": "126",
@@ -4953,7 +5138,7 @@
     ],
     "type": "Oral",
     "session": "T01-II Autonomy: Software Architectures",
-    "code": "WeB4.4",
+    "code": "WeB4",
     "date": "2026-09-23",
     "time": "14:15–14:30",
     "room": "Hotel-Ironwood",
@@ -4969,7 +5154,8 @@
       "Universitat Politecnica De Catalunya",
       "Institute of Marine Sciences (ICM-CSIC)",
       "Universidad Politécnica De Cataluña"
-    ]
+    ],
+    "presentation": "WeB4.4"
   },
   {
     "id": "552",
@@ -4983,7 +5169,7 @@
     ],
     "type": "Oral",
     "session": "T01-II Autonomy: Software Architectures",
-    "code": "WeB4.5",
+    "code": "WeB4",
     "date": "2026-09-23",
     "time": "14:30–14:45",
     "room": "Hotel-Ironwood",
@@ -4996,7 +5182,8 @@
     "affiliations": [
       "Old Dominion University",
       "Old Dominion Univeristy"
-    ]
+    ],
+    "presentation": "WeB4.5"
   },
   {
     "id": "555",
@@ -5009,7 +5196,7 @@
     ],
     "type": "Oral",
     "session": "T01-II Autonomy: Software Architectures",
-    "code": "WeB4.6",
+    "code": "WeB4",
     "date": "2026-09-23",
     "time": "14:45–15:00",
     "room": "Hotel-Ironwood",
@@ -5023,7 +5210,8 @@
       "Korea Research Institute of Ships and Ocean Engineering",
       "Korea Research Institute of Ships & Ocean Engineering(kriso)",
       "Korea Research Institute of Ships & Ocean Engineering"
-    ]
+    ],
+    "presentation": "WeB4.6"
   },
   {
     "id": "114",
@@ -5034,7 +5222,7 @@
     ],
     "type": "Oral",
     "session": "T03-III Navigation & Control: Guidance & Adaptive Control",
-    "code": "WeB5.1",
+    "code": "WeB5",
     "date": "2026-09-23",
     "time": "13:30–13:45",
     "room": "Hotel-Redwood",
@@ -5046,7 +5234,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#web5_01",
     "affiliations": [
       "University of Southern Denmark"
-    ]
+    ],
+    "presentation": "WeB5.1"
   },
   {
     "id": "166",
@@ -5058,7 +5247,7 @@
     ],
     "type": "Oral",
     "session": "T03-III Navigation & Control: Guidance & Adaptive Control",
-    "code": "WeB5.2",
+    "code": "WeB5",
     "date": "2026-09-23",
     "time": "13:45–14:00",
     "room": "Hotel-Redwood",
@@ -5072,7 +5261,8 @@
       "Johns Hopkins University",
       "U.S. Naval Academy",
       "Johns Hopkins Univ.,"
-    ]
+    ],
+    "presentation": "WeB5.2"
   },
   {
     "id": "233",
@@ -5083,7 +5273,7 @@
     ],
     "type": "Oral",
     "session": "T03-III Navigation & Control: Guidance & Adaptive Control",
-    "code": "WeB5.3",
+    "code": "WeB5",
     "date": "2026-09-23",
     "time": "14:00–14:15",
     "room": "Hotel-Redwood",
@@ -5095,7 +5285,8 @@
     "affiliations": [
       "Johns Hopkins University",
       "Johns Hopkins Univ.,"
-    ]
+    ],
+    "presentation": "WeB5.3"
   },
   {
     "id": "413",
@@ -5108,7 +5299,7 @@
     ],
     "type": "Oral",
     "session": "T03-III Navigation & Control: Guidance & Adaptive Control",
-    "code": "WeB5.4",
+    "code": "WeB5",
     "date": "2026-09-23",
     "time": "14:15–14:30",
     "room": "Hotel-Redwood",
@@ -5121,7 +5312,8 @@
     "affiliations": [
       "Fujitsu Limited",
       "Fujitsu Kyushu Network Technologies Limited"
-    ]
+    ],
+    "presentation": "WeB5.4"
   },
   {
     "id": "497",
@@ -5135,7 +5327,7 @@
     ],
     "type": "Oral",
     "session": "T03-III Navigation & Control: Guidance & Adaptive Control",
-    "code": "WeB5.5",
+    "code": "WeB5",
     "date": "2026-09-23",
     "time": "14:30–14:45",
     "room": "Hotel-Redwood",
@@ -5147,7 +5339,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#web5_05",
     "affiliations": [
       "Korea Research Institute of Ships and Ocean Engineering"
-    ]
+    ],
+    "presentation": "WeB5.5"
   },
   {
     "id": "247",
@@ -5160,7 +5353,7 @@
     ],
     "type": "Oral",
     "session": "T03-III Navigation & Control: Guidance & Adaptive Control",
-    "code": "WeB5.6",
+    "code": "WeB5",
     "date": "2026-09-23",
     "time": "14:45–15:00",
     "room": "Hotel-Redwood",
@@ -5172,7 +5365,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#web5_06",
     "affiliations": [
       "Louisiana State University"
-    ]
+    ],
+    "presentation": "WeB5.6"
   },
   {
     "id": "248",
@@ -5185,7 +5379,7 @@
     ],
     "type": "Oral",
     "session": "T07-II Ocean AI & Data: Data Systems & Interoperability",
-    "code": "WeB6.1",
+    "code": "WeB6",
     "date": "2026-09-23",
     "time": "13:30–13:45",
     "room": "Hotel-Cottonwood",
@@ -5199,7 +5393,8 @@
       "Ocean Motion Technologies, Inc",
       "Ocean Motion Technologies",
       "Ocean Motion Tech"
-    ]
+    ],
+    "presentation": "WeB6.1"
   },
   {
     "id": "418",
@@ -5216,7 +5411,7 @@
     ],
     "type": "Oral",
     "session": "T07-II Ocean AI & Data: Data Systems & Interoperability",
-    "code": "WeB6.2",
+    "code": "WeB6",
     "date": "2026-09-23",
     "time": "13:45–14:00",
     "room": "Hotel-Cottonwood",
@@ -5230,7 +5425,8 @@
       "Esri",
       "NOAA",
       "CIRES, University of Colorado Boulder"
-    ]
+    ],
+    "presentation": "WeB6.2"
   },
   {
     "id": "470",
@@ -5241,7 +5437,7 @@
     ],
     "type": "Oral",
     "session": "T07-II Ocean AI & Data: Data Systems & Interoperability",
-    "code": "WeB6.3",
+    "code": "WeB6",
     "date": "2026-09-23",
     "time": "14:00–14:15",
     "room": "Hotel-Cottonwood",
@@ -5254,7 +5450,8 @@
     "affiliations": [
       "Massachusetts Institute of Technology",
       "MIT Sea Grant"
-    ]
+    ],
+    "presentation": "WeB6.3"
   },
   {
     "id": "291",
@@ -5271,7 +5468,7 @@
     ],
     "type": "Oral",
     "session": "T07-II Ocean AI & Data: Data Systems & Interoperability",
-    "code": "WeB6.4",
+    "code": "WeB6",
     "date": "2026-09-23",
     "time": "14:15–14:30",
     "room": "Hotel-Cottonwood",
@@ -5285,7 +5482,8 @@
       "IHI Corporation",
       "LocationMind Inc",
       "ArkEdge Space Inc"
-    ]
+    ],
+    "presentation": "WeB6.4"
   },
   {
     "id": "567",
@@ -5297,7 +5495,7 @@
     ],
     "type": "Oral",
     "session": "T07-II Ocean AI & Data: Data Systems & Interoperability",
-    "code": "WeB6.5",
+    "code": "WeB6",
     "date": "2026-09-23",
     "time": "14:30–14:45",
     "room": "Hotel-Cottonwood",
@@ -5308,7 +5506,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#web6_05",
     "affiliations": [
       "University of New Hampshire"
-    ]
+    ],
+    "presentation": "WeB6.5"
   },
   {
     "id": "505",
@@ -5319,7 +5518,7 @@
     ],
     "type": "Oral",
     "session": "T07-II Ocean AI & Data: Data Systems & Interoperability",
-    "code": "WeB6.6",
+    "code": "WeB6",
     "date": "2026-09-23",
     "time": "14:45–15:00",
     "room": "Hotel-Cottonwood",
@@ -5331,7 +5530,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#web6_06",
     "affiliations": [
       "Virginia Institute of Marine Science"
-    ]
+    ],
+    "presentation": "WeB6.6"
   },
   {
     "id": "29",
@@ -5341,7 +5541,7 @@
     ],
     "type": "Oral",
     "session": "T09-II Acoustic Monitoring: Distributed Sensing & Cables",
-    "code": "WeB7.1",
+    "code": "WeB7",
     "date": "2026-09-23",
     "time": "13:30–13:45",
     "room": "Hotel-Bonsai I",
@@ -5353,7 +5553,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#web7_01",
     "affiliations": [
       "Naval Postgraduate School"
-    ]
+    ],
+    "presentation": "WeB7.1"
   },
   {
     "id": "30",
@@ -5372,7 +5573,7 @@
     ],
     "type": "Oral",
     "session": "T09-II Acoustic Monitoring: Distributed Sensing & Cables",
-    "code": "WeB7.2",
+    "code": "WeB7",
     "date": "2026-09-23",
     "time": "13:45–14:00",
     "room": "Hotel-Bonsai I",
@@ -5388,7 +5589,8 @@
       "Seismics Unusual, LLC",
       "Faculty of Science, Hokkaido University",
       "The University of Tokyo"
-    ]
+    ],
+    "presentation": "WeB7.2"
   },
   {
     "id": "393",
@@ -5401,7 +5603,7 @@
     ],
     "type": "Oral",
     "session": "T09-II Acoustic Monitoring: Distributed Sensing & Cables",
-    "code": "WeB7.3",
+    "code": "WeB7",
     "date": "2026-09-23",
     "time": "14:00–14:15",
     "room": "Hotel-Bonsai I",
@@ -5414,7 +5616,8 @@
       "National University of Singapore (NUS)",
       "National University of Singapore",
       "ARL, NUS, Singapore"
-    ]
+    ],
+    "presentation": "WeB7.3"
   },
   {
     "id": "394",
@@ -5428,7 +5631,7 @@
     ],
     "type": "Oral",
     "session": "T09-II Acoustic Monitoring: Distributed Sensing & Cables",
-    "code": "WeB7.4",
+    "code": "WeB7",
     "date": "2026-09-23",
     "time": "14:15–14:30",
     "room": "Hotel-Bonsai I",
@@ -5442,7 +5645,8 @@
       "Institute of Advanced Intelligence and Computing(IAIC), A*STAR, Singapore",
       "Institute of Advanced Intelligence and Computing (IAIC), A*STAR, Singapore",
       "National University of Singapore"
-    ]
+    ],
+    "presentation": "WeB7.4"
   },
   {
     "id": "528",
@@ -5462,7 +5666,7 @@
     ],
     "type": "Oral",
     "session": "T09-II Acoustic Monitoring: Distributed Sensing & Cables",
-    "code": "WeB7.5",
+    "code": "WeB7",
     "date": "2026-09-23",
     "time": "14:30–14:45",
     "room": "Hotel-Bonsai I",
@@ -5482,7 +5686,8 @@
       "Naval Undersea Warfare Center Division Newport",
       "Los Alamos National Laboratory",
       "University of Alaska Fairbanks"
-    ]
+    ],
+    "presentation": "WeB7.5"
   },
   {
     "id": "98",
@@ -5493,7 +5698,7 @@
     ],
     "type": "Oral",
     "session": "T08-II Ocean Observing: Low-Cost Instrumentation",
-    "code": "WeB8.1",
+    "code": "WeB8",
     "date": "2026-09-23",
     "time": "13:30–13:45",
     "room": "Center-Colton I",
@@ -5505,7 +5710,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#web8_01",
     "affiliations": [
       "CSUMB"
-    ]
+    ],
+    "presentation": "WeB8.1"
   },
   {
     "id": "124",
@@ -5518,7 +5724,7 @@
     ],
     "type": "Oral",
     "session": "T08-II Ocean Observing: Low-Cost Instrumentation",
-    "code": "WeB8.2",
+    "code": "WeB8",
     "date": "2026-09-23",
     "time": "13:45–14:00",
     "room": "Center-Colton I",
@@ -5533,7 +5739,8 @@
       "Cal Poly Maritime Academy",
       "University of Hawai’i, Applied Research Laboratory",
       "Rutgers University Center for Ocean Observing Leadership"
-    ]
+    ],
+    "presentation": "WeB8.2"
   },
   {
     "id": "460",
@@ -5549,7 +5756,7 @@
     ],
     "type": "Oral",
     "session": "T08-II Ocean Observing: Low-Cost Instrumentation",
-    "code": "WeB8.3",
+    "code": "WeB8",
     "date": "2026-09-23",
     "time": "14:00–14:15",
     "room": "Center-Colton I",
@@ -5565,7 +5772,8 @@
       "University of Washington, Mechanical Engineering",
       "Applied Physics Laboratory, Polar Science Center",
       "Applied Physics Laboratory, Ocean Engineering"
-    ]
+    ],
+    "presentation": "WeB8.3"
   },
   {
     "id": "433",
@@ -5582,7 +5790,7 @@
     ],
     "type": "Oral",
     "session": "T08-II Ocean Observing: Low-Cost Instrumentation",
-    "code": "WeB8.4",
+    "code": "WeB8",
     "date": "2026-09-23",
     "time": "14:15–14:30",
     "room": "Center-Colton I",
@@ -5596,7 +5804,8 @@
       "Hohonu",
       "MBARI Synchro",
       "Dusek Coastal Consulting"
-    ]
+    ],
+    "presentation": "WeB8.4"
   },
   {
     "id": "258",
@@ -5609,7 +5818,7 @@
     ],
     "type": "Oral",
     "session": "T08-II Ocean Observing: Low-Cost Instrumentation",
-    "code": "WeB8.5",
+    "code": "WeB8",
     "date": "2026-09-23",
     "time": "14:30–14:45",
     "room": "Center-Colton I",
@@ -5623,7 +5832,8 @@
       "Hamburg University of Technology",
       "McGill University",
       "TU Munich"
-    ]
+    ],
+    "presentation": "WeB8.5"
   },
   {
     "id": "100",
@@ -5634,7 +5844,7 @@
     ],
     "type": "Oral",
     "session": "T10-III Ocean Environment: Polar & Under-Ice",
-    "code": "WeB9.1",
+    "code": "WeB9",
     "date": "2026-09-23",
     "time": "13:30–13:45",
     "room": "Center-Colton II",
@@ -5647,7 +5857,8 @@
     "affiliations": [
       "NSWC PCD",
       "Naval Surface Warfare Center, Panama City Division"
-    ]
+    ],
+    "presentation": "WeB9.1"
   },
   {
     "id": "229",
@@ -5663,7 +5874,7 @@
     ],
     "type": "Oral",
     "session": "T10-III Ocean Environment: Polar & Under-Ice",
-    "code": "WeB9.2",
+    "code": "WeB9",
     "date": "2026-09-23",
     "time": "13:45–14:00",
     "room": "Center-Colton II",
@@ -5679,7 +5890,8 @@
       "Universität Bremen / MARUM",
       "German Research Centre for Artificial Intelligence (DFKI GmbH)",
       "MARUM, University of Bremen"
-    ]
+    ],
+    "presentation": "WeB9.2"
   },
   {
     "id": "468",
@@ -5692,7 +5904,7 @@
     ],
     "type": "Oral",
     "session": "T10-III Ocean Environment: Polar & Under-Ice",
-    "code": "WeB9.3",
+    "code": "WeB9",
     "date": "2026-09-23",
     "time": "14:00–14:15",
     "room": "Center-Colton II",
@@ -5704,7 +5916,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#web9_03",
     "affiliations": [
       "Michigan Technological University"
-    ]
+    ],
+    "presentation": "WeB9.3"
   },
   {
     "id": "9",
@@ -5716,7 +5929,7 @@
     ],
     "type": "Oral",
     "session": "T10-III Ocean Environment: Polar & Under-Ice",
-    "code": "WeB9.4",
+    "code": "WeB9",
     "date": "2026-09-23",
     "time": "14:15–14:30",
     "room": "Center-Colton II",
@@ -5728,7 +5941,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#web9_04",
     "affiliations": [
       "Agency for Defense Development"
-    ]
+    ],
+    "presentation": "WeB9.4"
   },
   {
     "id": "129",
@@ -5741,7 +5955,7 @@
     ],
     "type": "Oral",
     "session": "T10-III Ocean Environment: Polar & Under-Ice",
-    "code": "WeB9.5",
+    "code": "WeB9",
     "date": "2026-09-23",
     "time": "14:30–14:45",
     "room": "Center-Colton II",
@@ -5755,7 +5969,8 @@
       "MIT",
       "MIT Lincoln Laboratory",
       "Havguard AS"
-    ]
+    ],
+    "presentation": "WeB9.5"
   },
   {
     "id": "55",
@@ -5768,7 +5983,7 @@
     ],
     "type": "Oral",
     "session": "T11-II Marine Energy: Offshore Structures",
-    "code": "WeB10.1",
+    "code": "WeB10",
     "date": "2026-09-23",
     "time": "13:30–13:45",
     "room": "Center-Colton III",
@@ -5781,7 +5996,8 @@
     "affiliations": [
       "The University of Tokyo",
       "Tokyo University of Marine Science and Technology"
-    ]
+    ],
+    "presentation": "WeB10.1"
   },
   {
     "id": "263",
@@ -5795,7 +6011,7 @@
     ],
     "type": "Oral",
     "session": "T11-II Marine Energy: Offshore Structures",
-    "code": "WeB10.2",
+    "code": "WeB10",
     "date": "2026-09-23",
     "time": "13:45–14:00",
     "room": "Center-Colton III",
@@ -5805,7 +6021,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#web10_02",
     "affiliations": [
       "University of Houston"
-    ]
+    ],
+    "presentation": "WeB10.2"
   },
   {
     "id": "317",
@@ -5818,7 +6035,7 @@
     ],
     "type": "Oral",
     "session": "T11-II Marine Energy: Offshore Structures",
-    "code": "WeB10.3",
+    "code": "WeB10",
     "date": "2026-09-23",
     "time": "14:00–14:15",
     "room": "Center-Colton III",
@@ -5828,7 +6045,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#web10_03",
     "affiliations": [
       "University of Houston"
-    ]
+    ],
+    "presentation": "WeB10.3"
   },
   {
     "id": "432",
@@ -5842,7 +6060,7 @@
     ],
     "type": "Oral",
     "session": "T11-II Marine Energy: Offshore Structures",
-    "code": "WeB10.4",
+    "code": "WeB10",
     "date": "2026-09-23",
     "time": "14:15–14:30",
     "room": "Center-Colton III",
@@ -5855,7 +6073,8 @@
     "affiliations": [
       "Sandia National Laboratories",
       "Sandia National Labratories"
-    ]
+    ],
+    "presentation": "WeB10.4"
   },
   {
     "id": "305",
@@ -5866,7 +6085,7 @@
     ],
     "type": "Oral",
     "session": "T11-II Marine Energy: Offshore Structures",
-    "code": "WeB10.5",
+    "code": "WeB10",
     "date": "2026-09-23",
     "time": "14:30–14:45",
     "room": "Center-Colton III",
@@ -5878,7 +6097,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#web10_05",
     "affiliations": [
       "Pacific Northwest National Laboratory"
-    ]
+    ],
+    "presentation": "WeB10.5"
   },
   {
     "id": "421",
@@ -5894,7 +6114,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.1",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -5908,7 +6128,8 @@
       "George Mason University",
       "University of Maryland, College Park",
       "University of Florida"
-    ]
+    ],
+    "presentation": "WeCP.1"
   },
   {
     "id": "614",
@@ -5922,7 +6143,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.2",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -5937,7 +6158,8 @@
       "University of Pennsylvania",
       "Massachusetts Institute of Technology",
       "Draper"
-    ]
+    ],
+    "presentation": "WeCP.2"
   },
   {
     "id": "425",
@@ -5951,7 +6173,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.3",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -5963,7 +6185,8 @@
     "affiliations": [
       "George Washington University",
       "US Naval Research Lab, Code 5534"
-    ]
+    ],
+    "presentation": "WeCP.3"
   },
   {
     "id": "543",
@@ -5975,7 +6198,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.4",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -5987,7 +6210,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wecp_04",
     "affiliations": [
       "Florida Atlantic University"
-    ]
+    ],
+    "presentation": "WeCP.4"
   },
   {
     "id": "450",
@@ -6001,7 +6225,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.5",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6012,7 +6236,8 @@
     "affiliations": [
       "Missouri State University",
       "Missouri State University, USA"
-    ]
+    ],
+    "presentation": "WeCP.5"
   },
   {
     "id": "390",
@@ -6026,7 +6251,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.6",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6039,7 +6264,8 @@
       "Rutgers University-New Brunswick",
       "Rutgers University, Department of Marine and Coastal Sciences",
       "Rutgers University"
-    ]
+    ],
+    "presentation": "WeCP.6"
   },
   {
     "id": "478",
@@ -6057,7 +6283,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.7",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6074,7 +6300,8 @@
       "NIST",
       "National Institute of Standards and Technology",
       "Applied Design Corporation"
-    ]
+    ],
+    "presentation": "WeCP.7"
   },
   {
     "id": "583",
@@ -6086,7 +6313,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.8",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6099,7 +6326,8 @@
     "affiliations": [
       "INESC TEC",
       "INESC TEC/FEUP"
-    ]
+    ],
+    "presentation": "WeCP.8"
   },
   {
     "id": "480",
@@ -6116,7 +6344,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.9",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6129,7 +6357,8 @@
     "affiliations": [
       "MBARI",
       "Monterey Bay Aquarium Research Institute"
-    ]
+    ],
+    "presentation": "WeCP.9"
   },
   {
     "id": "596",
@@ -6142,7 +6371,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.10",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6155,7 +6384,8 @@
     "affiliations": [
       "MBARI",
       "Monterey Bay Aquarium Research Institute"
-    ]
+    ],
+    "presentation": "WeCP.10"
   },
   {
     "id": "370",
@@ -6166,7 +6396,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.11",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6179,7 +6409,8 @@
     "affiliations": [
       "Ocean College, Zhejiang University",
       "Zhejiang University"
-    ]
+    ],
+    "presentation": "WeCP.11"
   },
   {
     "id": "349",
@@ -6196,7 +6427,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.12",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6212,7 +6443,8 @@
       "Saildrone",
       "University of New Hampshire",
       "NOAA Office of Coast Survey"
-    ]
+    ],
+    "presentation": "WeCP.12"
   },
   {
     "id": "352",
@@ -6225,7 +6457,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.13",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6240,7 +6472,8 @@
       "University of Puerto Rico Mayagüez, Department of Marine Science",
       "University of Puerto Rico",
       "Professor of Electrical Engineering, UPR-Mayagüez"
-    ]
+    ],
+    "presentation": "WeCP.13"
   },
   {
     "id": "355",
@@ -6255,7 +6488,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.14",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6270,7 +6503,8 @@
       "Dalhousie University",
       "NPS",
       "Naval Postgraduate School"
-    ]
+    ],
+    "presentation": "WeCP.14"
   },
   {
     "id": "314",
@@ -6283,7 +6517,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.15",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6297,7 +6531,8 @@
       "Noaa - Nmfs",
       "Noaa",
       "Florida International University"
-    ]
+    ],
+    "presentation": "WeCP.15"
   },
   {
     "id": "571",
@@ -6310,7 +6545,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.16",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6324,7 +6559,8 @@
       "UTAD",
       "INESC TEC/FEUP",
       "INESC TEC"
-    ]
+    ],
+    "presentation": "WeCP.16"
   },
   {
     "id": "581",
@@ -6339,7 +6575,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.17",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6352,7 +6588,8 @@
     "affiliations": [
       "MBARI",
       "Monterey Bay Aquarium Research Institute"
-    ]
+    ],
+    "presentation": "WeCP.17"
   },
   {
     "id": "496",
@@ -6368,7 +6605,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.18",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6384,7 +6621,8 @@
       "Universite Aix Marseille",
       "Universite De Technologie De Compiegne",
       "Université De Technologie De Compiègne"
-    ]
+    ],
+    "presentation": "WeCP.18"
   },
   {
     "id": "57",
@@ -6398,7 +6636,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.19",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6409,7 +6647,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wecp_19",
     "affiliations": [
       "Institute of Solid State Physics, University of Latvia"
-    ]
+    ],
+    "presentation": "WeCP.19"
   },
   {
     "id": "426",
@@ -6422,7 +6661,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.20",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6434,7 +6673,8 @@
     "affiliations": [
       "Trinity College Dublin",
       "Met Éireann"
-    ]
+    ],
+    "presentation": "WeCP.20"
   },
   {
     "id": "13",
@@ -6448,7 +6688,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.21",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6460,7 +6700,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wecp_21",
     "affiliations": [
       "Hoseo University"
-    ]
+    ],
+    "presentation": "WeCP.21"
   },
   {
     "id": "264",
@@ -6472,7 +6713,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.22",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6484,7 +6725,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wecp_22",
     "affiliations": [
       "Monterey Bay Aquarium Research Institute"
-    ]
+    ],
+    "presentation": "WeCP.22"
   },
   {
     "id": "536",
@@ -6500,7 +6742,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.23",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6514,7 +6756,8 @@
       "University of South Florida",
       "University of Florida",
       "Seoul National University"
-    ]
+    ],
+    "presentation": "WeCP.23"
   },
   {
     "id": "407",
@@ -6532,7 +6775,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.24",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6546,7 +6789,8 @@
       "University of Michigan",
       "University of Michigan Ann Arbor",
       "University of Michigan, Ann Arbor"
-    ]
+    ],
+    "presentation": "WeCP.24"
   },
   {
     "id": "551",
@@ -6560,7 +6804,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.25",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6571,7 +6815,8 @@
     "affiliations": [
       "Mississippi State University",
       "Western Kentucky University"
-    ]
+    ],
+    "presentation": "WeCP.25"
   },
   {
     "id": "131",
@@ -6582,7 +6827,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.26",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6595,7 +6840,8 @@
     "affiliations": [
       "Graduate School of Frontier Sciences, the University of Tokyo",
       "The University of Tokyo"
-    ]
+    ],
+    "presentation": "WeCP.26"
   },
   {
     "id": "451",
@@ -6607,7 +6853,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.27",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6617,7 +6863,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wecp_27",
     "affiliations": [
       "Brigham Young University"
-    ]
+    ],
+    "presentation": "WeCP.27"
   },
   {
     "id": "185",
@@ -6629,7 +6876,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.28",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6641,7 +6888,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wecp_28",
     "affiliations": [
       "Korea Polar Research Institute"
-    ]
+    ],
+    "presentation": "WeCP.28"
   },
   {
     "id": "396",
@@ -6654,7 +6902,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.29",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6667,7 +6915,8 @@
     "affiliations": [
       "Korea Institute of Ocean Science and Technology (KIOST)",
       "Korea Institute of Ocean Science and Technology"
-    ]
+    ],
+    "presentation": "WeCP.29"
   },
   {
     "id": "203",
@@ -6681,7 +6930,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.30",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6694,7 +6943,8 @@
     "affiliations": [
       "The University of Tokyo",
       "HAMA K.K"
-    ]
+    ],
+    "presentation": "WeCP.30"
   },
   {
     "id": "160",
@@ -6707,7 +6957,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.31",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6721,7 +6971,8 @@
       "Helzel Messtechnik GmbH",
       "James Cook University",
       "Xi-Advies B.V"
-    ]
+    ],
+    "presentation": "WeCP.31"
   },
   {
     "id": "241",
@@ -6732,7 +6983,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.32",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6744,7 +6995,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wecp_32",
     "affiliations": [
       "University of Washington - Applied Physics Laboratory"
-    ]
+    ],
+    "presentation": "WeCP.32"
   },
   {
     "id": "168",
@@ -6755,7 +7007,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.33",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6768,7 +7020,8 @@
     "affiliations": [
       "Monterey Bay Aquarium Research Institute",
       "California State University Monterey Bay (CSUMB)"
-    ]
+    ],
+    "presentation": "WeCP.33"
   },
   {
     "id": "415",
@@ -6779,7 +7032,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.34",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6791,7 +7044,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wecp_34",
     "affiliations": [
       "Florida Institute of Technology"
-    ]
+    ],
+    "presentation": "WeCP.34"
   },
   {
     "id": "591",
@@ -6801,7 +7055,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.35",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6813,7 +7067,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wecp_35",
     "affiliations": [
       "UCSB"
-    ]
+    ],
+    "presentation": "WeCP.35"
   },
   {
     "id": "603",
@@ -6824,7 +7079,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.36",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6836,7 +7091,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wecp_36",
     "affiliations": [
       "University of California Santa Cruz"
-    ]
+    ],
+    "presentation": "WeCP.36"
   },
   {
     "id": "217",
@@ -6849,7 +7105,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.37",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6863,7 +7119,8 @@
       "Royal Military Academy",
       "Royal Military Academy of Belgium",
       "Université Catolique De Louvain"
-    ]
+    ],
+    "presentation": "WeCP.37"
   },
   {
     "id": "523",
@@ -6876,7 +7133,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.38",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6888,7 +7145,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wecp_38",
     "affiliations": [
       "Esri"
-    ]
+    ],
+    "presentation": "WeCP.38"
   },
   {
     "id": "219",
@@ -6901,7 +7159,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.39",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6916,7 +7174,8 @@
       "RTX (Raytheon) El Segundo, CA",
       "Goddard Space Flight Center",
       "MORGAN STATE UNIV./ NASA Goddard Space Flight Center"
-    ]
+    ],
+    "presentation": "WeCP.39"
   },
   {
     "id": "457",
@@ -6926,7 +7185,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.40",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6938,7 +7197,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wecp_40",
     "affiliations": [
       "Tagae EcoAware Solutions LLC"
-    ]
+    ],
+    "presentation": "WeCP.40"
   },
   {
     "id": "333",
@@ -6951,7 +7211,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.41",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6964,7 +7224,8 @@
       "Brigham Young University",
       "National Oceanography Centre",
       "National Oceanographic Center, Southampton"
-    ]
+    ],
+    "presentation": "WeCP.41"
   },
   {
     "id": "534",
@@ -6979,7 +7240,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.42",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -6993,7 +7254,8 @@
       "The Marine Mammal Center",
       "University of New Brunswick",
       "Woods Hole Oceanographic Institution"
-    ]
+    ],
+    "presentation": "WeCP.42"
   },
   {
     "id": "502",
@@ -7006,7 +7268,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.43",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -7017,7 +7279,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wecp_43",
     "affiliations": [
       "Woods Hole Oceanographic Institution"
-    ]
+    ],
+    "presentation": "WeCP.43"
   },
   {
     "id": "560",
@@ -7038,7 +7301,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.44",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -7054,7 +7317,8 @@
       "University of Michigan",
       "University of Pennsylvania",
       "Analog Devices"
-    ]
+    ],
+    "presentation": "WeCP.44"
   },
   {
     "id": "514",
@@ -7065,7 +7329,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.45",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -7075,7 +7339,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wecp_45",
     "affiliations": [
       "Clarkson University"
-    ]
+    ],
+    "presentation": "WeCP.45"
   },
   {
     "id": "487",
@@ -7086,7 +7351,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.46",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -7098,7 +7363,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wecp_46",
     "affiliations": [
       "University of Washington"
-    ]
+    ],
+    "presentation": "WeCP.46"
   },
   {
     "id": "599",
@@ -7112,7 +7378,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.47",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -7124,7 +7390,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wecp_47",
     "affiliations": [
       "Santa Clara University"
-    ]
+    ],
+    "presentation": "WeCP.47"
   },
   {
     "id": "557",
@@ -7136,7 +7403,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.48",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -7150,7 +7417,8 @@
       "Massachusetts Institute of Technology",
       "MIT Sea Grant",
       "Department of Mechanical Engineering, Massachusetts Institute of Technology"
-    ]
+    ],
+    "presentation": "WeCP.48"
   },
   {
     "id": "273",
@@ -7163,7 +7431,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.49",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -7177,7 +7445,8 @@
       "Brigham Young University",
       "National Oceanographic Center, Southampton",
       "University of Southampton"
-    ]
+    ],
+    "presentation": "WeCP.49"
   },
   {
     "id": "319",
@@ -7188,7 +7457,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.50",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -7201,7 +7470,8 @@
     "affiliations": [
       "Monterey Bay Aquarium Research Institute",
       "MBARI"
-    ]
+    ],
+    "presentation": "WeCP.50"
   },
   {
     "id": "103",
@@ -7215,7 +7485,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.51",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -7229,7 +7499,8 @@
       "Sofar Ocean Technologies",
       "Stanford University",
       "Sofar Ocean"
-    ]
+    ],
+    "presentation": "WeCP.51"
   },
   {
     "id": "71",
@@ -7249,7 +7520,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.52",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -7267,7 +7538,8 @@
       "National Oceanography Centre",
       "Department of Ocean and Earth Science, University of Southampton",
       "ARDITI - Agência Regional Para O Desenvolvimento Da Investigação"
-    ]
+    ],
+    "presentation": "WeCP.52"
   },
   {
     "id": "549",
@@ -7280,7 +7552,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.53",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -7294,7 +7566,8 @@
       "Université Du Québec à Rimouski",
       "Ecole De Technologie Superieure",
       "Cornell University"
-    ]
+    ],
+    "presentation": "WeCP.53"
   },
   {
     "id": "173",
@@ -7308,7 +7581,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.54",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -7321,7 +7594,8 @@
     "affiliations": [
       "NEC Corporation",
       "The University of Tokyo"
-    ]
+    ],
+    "presentation": "WeCP.54"
   },
   {
     "id": "368",
@@ -7343,7 +7617,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.55",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -7358,7 +7632,8 @@
       "Monterey Bay Aquarium Research Institute",
       "Lightscline",
       "Lightscline Inc"
-    ]
+    ],
+    "presentation": "WeCP.55"
   },
   {
     "id": "189",
@@ -7371,7 +7646,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.56",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -7383,7 +7658,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wecp_56",
     "affiliations": [
       "National Cheng Kung University"
-    ]
+    ],
+    "presentation": "WeCP.56"
   },
   {
     "id": "192",
@@ -7398,7 +7674,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.57",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -7410,7 +7686,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wecp_57",
     "affiliations": [
       "National Cheng Kung University"
-    ]
+    ],
+    "presentation": "WeCP.57"
   },
   {
     "id": "481",
@@ -7425,7 +7702,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.58",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -7441,7 +7718,8 @@
       "UVM, MBARI",
       "Monterey Bay Aquarium Research Institute",
       "Whale Trust"
-    ]
+    ],
+    "presentation": "WeCP.58"
   },
   {
     "id": "531",
@@ -7453,7 +7731,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.59",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -7466,7 +7744,8 @@
     "affiliations": [
       "Monterey Bay Aquarium Research Institute",
       "MBARI"
-    ]
+    ],
+    "presentation": "WeCP.59"
   },
   {
     "id": "566",
@@ -7487,7 +7766,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.60",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -7507,7 +7786,8 @@
       "Cornell K. Lisa Yang Center for Conservation Bioacoustics",
       "Technische Universitat Chemnit",
       "Massachusetts Institute of Technology"
-    ]
+    ],
+    "presentation": "WeCP.60"
   },
   {
     "id": "542",
@@ -7524,7 +7804,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.61",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -7539,7 +7819,8 @@
       "Monterey Bay Aquarium Research Institute",
       "Monterey Bay Aquarium Research Insitute",
       "USGS"
-    ]
+    ],
+    "presentation": "WeCP.61"
   },
   {
     "id": "494",
@@ -7555,7 +7836,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.62",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -7567,7 +7848,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wecp_62",
     "affiliations": [
       "Ifremer"
-    ]
+    ],
+    "presentation": "WeCP.62"
   },
   {
     "id": "608",
@@ -7583,7 +7865,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.63",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -7599,7 +7881,8 @@
       "MBARI",
       "Monterey Bay Aquarium Research Institute (MBARI)",
       "Smithsonian National Museum of Natural History, Washington, DC, USA"
-    ]
+    ],
+    "presentation": "WeCP.63"
   },
   {
     "id": "486",
@@ -7610,7 +7893,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.64",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -7623,7 +7906,8 @@
     "affiliations": [
       "University of South Florida",
       "Northern New Mexico College"
-    ]
+    ],
+    "presentation": "WeCP.64"
   },
   {
     "id": "522",
@@ -7642,7 +7926,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.65",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -7659,7 +7943,8 @@
       "University of Bergen Bjerknes Centre for Climate Research",
       "University of Washington Applied Physics Laboratory",
       "University of Rhode Island Graduate School of Oceanography"
-    ]
+    ],
+    "presentation": "WeCP.65"
   },
   {
     "id": "578",
@@ -7672,7 +7957,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.66",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -7685,7 +7970,8 @@
       "Moss Landing Marine Labs, San Jose State University",
       "California Polytechnic State University",
       "Virginia Institute of Marine Science"
-    ]
+    ],
+    "presentation": "WeCP.66"
   },
   {
     "id": "290",
@@ -7701,7 +7987,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.67",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -7714,7 +8000,8 @@
     "affiliations": [
       "University of Palermo",
       "ITET Girolamo Caruso"
-    ]
+    ],
+    "presentation": "WeCP.67"
   },
   {
     "id": "310",
@@ -7728,7 +8015,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.68",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -7740,7 +8027,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wecp_68",
     "affiliations": [
       "University of Palermo"
-    ]
+    ],
+    "presentation": "WeCP.68"
   },
   {
     "id": "43",
@@ -7751,7 +8039,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.69",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -7763,7 +8051,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wecp_69",
     "affiliations": [
       "DOE"
-    ]
+    ],
+    "presentation": "WeCP.69"
   },
   {
     "id": "14",
@@ -7776,7 +8065,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.70",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -7790,7 +8079,8 @@
       "Korea Maritime and Ocean University",
       "Korea Research Institute of Ships and Ocean Engineering",
       "Korea Research Institute of Ships & Ocean Engineering"
-    ]
+    ],
+    "presentation": "WeCP.70"
   },
   {
     "id": "344",
@@ -7803,7 +8093,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.71",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -7816,7 +8106,8 @@
     "affiliations": [
       "Brigham Young University",
       "US Naval Research Lab, Code 5534"
-    ]
+    ],
+    "presentation": "WeCP.71"
   },
   {
     "id": "452",
@@ -7831,7 +8122,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.72",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -7844,7 +8135,8 @@
     "affiliations": [
       "Alaska Ocean Observing System",
       "AOOS"
-    ]
+    ],
+    "presentation": "WeCP.72"
   },
   {
     "id": "553",
@@ -7856,7 +8148,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.73",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -7870,7 +8162,8 @@
       "Rutgers Cooperative Extension of Ocean County",
       "Rutgers, the State University of New Jersey",
       "Rutgers University"
-    ]
+    ],
+    "presentation": "WeCP.73"
   },
   {
     "id": "580",
@@ -7880,7 +8173,7 @@
     ],
     "type": "General Poster",
     "session": "Poster Session Wednesday",
-    "code": "WeCP.74",
+    "code": "WeCP",
     "date": "2026-09-23",
     "time": "15:30–17:00",
     "room": "Center-DeAnza Ballroom",
@@ -7892,7 +8185,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_3.html#wecp_74",
     "affiliations": [
       "Western Flyer Foundation"
-    ]
+    ],
+    "presentation": "WeCP.74"
   },
   {
     "id": "283",
@@ -7904,7 +8198,7 @@
     ],
     "type": "Oral",
     "session": "T01-III Autonomy: Trustworthy Autonomy",
-    "code": "ThA4.1",
+    "code": "ThA4",
     "date": "2026-09-24",
     "time": "08:30–08:45",
     "room": "Hotel-Ironwood",
@@ -7916,7 +8210,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#tha4_01",
     "affiliations": [
       "Louisiana State University"
-    ]
+    ],
+    "presentation": "ThA4.1"
   },
   {
     "id": "249",
@@ -7927,7 +8222,7 @@
     ],
     "type": "Oral",
     "session": "T01-III Autonomy: Trustworthy Autonomy",
-    "code": "ThA4.2",
+    "code": "ThA4",
     "date": "2026-09-24",
     "time": "08:45–09:00",
     "room": "Hotel-Ironwood",
@@ -7939,7 +8234,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#tha4_02",
     "affiliations": [
       "Woods Hole Oceanographic Institution"
-    ]
+    ],
+    "presentation": "ThA4.2"
   },
   {
     "id": "360",
@@ -7955,7 +8251,7 @@
     ],
     "type": "Oral",
     "session": "T01-III Autonomy: Trustworthy Autonomy",
-    "code": "ThA4.3",
+    "code": "ThA4",
     "date": "2026-09-24",
     "time": "09:00–09:15",
     "room": "Hotel-Ironwood",
@@ -7969,7 +8265,8 @@
       "University of Tokyo",
       "University of Southampton",
       "The University of Tokyo"
-    ]
+    ],
+    "presentation": "ThA4.3"
   },
   {
     "id": "10",
@@ -7982,7 +8279,7 @@
     ],
     "type": "Oral",
     "session": "T01-III Autonomy: Trustworthy Autonomy",
-    "code": "ThA4.4",
+    "code": "ThA4",
     "date": "2026-09-24",
     "time": "09:15–09:30",
     "room": "Hotel-Ironwood",
@@ -7997,7 +8294,8 @@
       "Johns Hopkins University Applied Physics Laboratory",
       "JHU/APL",
       "Johns Hopkins University Applied Physics Lab"
-    ]
+    ],
+    "presentation": "ThA4.4"
   },
   {
     "id": "440",
@@ -8008,7 +8306,7 @@
     ],
     "type": "Oral",
     "session": "T01-III Autonomy: Trustworthy Autonomy",
-    "code": "ThA4.5",
+    "code": "ThA4",
     "date": "2026-09-24",
     "time": "09:30–09:45",
     "room": "Hotel-Ironwood",
@@ -8019,7 +8317,8 @@
     "affiliations": [
       "Missouri State University",
       "Missouri State University, USA"
-    ]
+    ],
+    "presentation": "ThA4.5"
   },
   {
     "id": "428",
@@ -8031,7 +8330,7 @@
     ],
     "type": "Oral",
     "session": "T03-IV Navigation & Control: Perception & Sim-To-Real",
-    "code": "ThA5.1",
+    "code": "ThA5",
     "date": "2026-09-24",
     "time": "08:30–08:45",
     "room": "Hotel-Redwood",
@@ -8043,7 +8342,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#tha5_01",
     "affiliations": [
       "University of Washington"
-    ]
+    ],
+    "presentation": "ThA5.1"
   },
   {
     "id": "436",
@@ -8056,7 +8356,7 @@
     ],
     "type": "Oral",
     "session": "T03-IV Navigation & Control: Perception & Sim-To-Real",
-    "code": "ThA5.2",
+    "code": "ThA5",
     "date": "2026-09-24",
     "time": "08:45–09:00",
     "room": "Hotel-Redwood",
@@ -8069,7 +8369,8 @@
     "affiliations": [
       "Naval Undersea Warfare Center",
       "University of Rhode Island"
-    ]
+    ],
+    "presentation": "ThA5.2"
   },
   {
     "id": "447",
@@ -8081,7 +8382,7 @@
     ],
     "type": "Oral",
     "session": "T03-IV Navigation & Control: Perception & Sim-To-Real",
-    "code": "ThA5.3",
+    "code": "ThA5",
     "date": "2026-09-24",
     "time": "09:00–09:15",
     "room": "Hotel-Redwood",
@@ -8093,7 +8394,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#tha5_03",
     "affiliations": [
       "Northeastern University"
-    ]
+    ],
+    "presentation": "ThA5.3"
   },
   {
     "id": "517",
@@ -8104,7 +8406,7 @@
     ],
     "type": "Oral",
     "session": "T03-IV Navigation & Control: Perception & Sim-To-Real",
-    "code": "ThA5.4",
+    "code": "ThA5",
     "date": "2026-09-24",
     "time": "09:15–09:30",
     "room": "Hotel-Redwood",
@@ -8116,7 +8418,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#tha5_04",
     "affiliations": [
       "University of Massachusetts Lowell"
-    ]
+    ],
+    "presentation": "ThA5.4"
   },
   {
     "id": "246",
@@ -8128,7 +8431,7 @@
     ],
     "type": "Oral",
     "session": "T03-IV Navigation & Control: Perception & Sim-To-Real",
-    "code": "ThA5.5",
+    "code": "ThA5",
     "date": "2026-09-24",
     "time": "09:30–09:45",
     "room": "Hotel-Redwood",
@@ -8140,7 +8443,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#tha5_05",
     "affiliations": [
       "Louisiana State University"
-    ]
+    ],
+    "presentation": "ThA5.5"
   },
   {
     "id": "410",
@@ -8151,7 +8455,7 @@
     ],
     "type": "Oral",
     "session": "T06-II Imaging & Vision: 3D Vision & Image Synthesis",
-    "code": "ThA6.1",
+    "code": "ThA6",
     "date": "2026-09-24",
     "time": "08:30–08:45",
     "room": "Hotel-Cottonwood",
@@ -8164,7 +8468,8 @@
     "affiliations": [
       "IT University Copenhaguen, EIVA A/S",
       "IT University of Copenhagen"
-    ]
+    ],
+    "presentation": "ThA6.1"
   },
   {
     "id": "474",
@@ -8174,7 +8479,7 @@
     ],
     "type": "Oral",
     "session": "T06-II Imaging & Vision: 3D Vision & Image Synthesis",
-    "code": "ThA6.2",
+    "code": "ThA6",
     "date": "2026-09-24",
     "time": "08:45–09:00",
     "room": "Hotel-Cottonwood",
@@ -8186,7 +8491,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#tha6_02",
     "affiliations": [
       "BASIS Independent Silicon Valley"
-    ]
+    ],
+    "presentation": "ThA6.2"
   },
   {
     "id": "16",
@@ -8202,7 +8508,7 @@
     ],
     "type": "Oral",
     "session": "T06-II Imaging & Vision: 3D Vision & Image Synthesis",
-    "code": "ThA6.3",
+    "code": "ThA6",
     "date": "2026-09-24",
     "time": "09:00–09:15",
     "room": "Hotel-Cottonwood",
@@ -8217,7 +8523,8 @@
       "National University of Singapore",
       "National University of Singapore (NUS)",
       "ARL, NUS, Singapore"
-    ]
+    ],
+    "presentation": "ThA6.3"
   },
   {
     "id": "272",
@@ -8229,7 +8536,7 @@
     ],
     "type": "Oral",
     "session": "T06-II Imaging & Vision: 3D Vision & Image Synthesis",
-    "code": "ThA6.4",
+    "code": "ThA6",
     "date": "2026-09-24",
     "time": "09:15–09:30",
     "room": "Hotel-Cottonwood",
@@ -8243,7 +8550,8 @@
       "Naval Surface Warfare Center, Panama City Division",
       "Naval Surface Warfare Center - Panama City Division",
       "Arizona State University"
-    ]
+    ],
+    "presentation": "ThA6.4"
   },
   {
     "id": "268",
@@ -8255,7 +8563,7 @@
     ],
     "type": "Oral",
     "session": "T06-II Imaging & Vision: 3D Vision & Image Synthesis",
-    "code": "ThA6.5",
+    "code": "ThA6",
     "date": "2026-09-24",
     "time": "09:30–09:45",
     "room": "Hotel-Cottonwood",
@@ -8269,7 +8577,8 @@
       "NSWC-PCD",
       "Naval Surface Warfare Center - Panama City Division",
       "Arizona State University"
-    ]
+    ],
+    "presentation": "ThA6.5"
   },
   {
     "id": "170",
@@ -8280,7 +8589,7 @@
     ],
     "type": "Oral",
     "session": "T04-III Sonar & Acoustics: Target Recognition",
-    "code": "ThA7.1",
+    "code": "ThA7",
     "date": "2026-09-24",
     "time": "08:30–08:45",
     "room": "Hotel-Bonsai I",
@@ -8292,7 +8601,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#tha7_01",
     "affiliations": [
       "Sejong University"
-    ]
+    ],
+    "presentation": "ThA7.1"
   },
   {
     "id": "209",
@@ -8306,7 +8616,7 @@
     ],
     "type": "Oral",
     "session": "T04-III Sonar & Acoustics: Target Recognition",
-    "code": "ThA7.2",
+    "code": "ThA7",
     "date": "2026-09-24",
     "time": "08:45–09:00",
     "room": "Hotel-Bonsai I",
@@ -8321,7 +8631,8 @@
       "Université Catolique De Louvain",
       "Royal Military Academy of Belgium",
       "Royal Military Academy"
-    ]
+    ],
+    "presentation": "ThA7.2"
   },
   {
     "id": "136",
@@ -8332,7 +8643,7 @@
     ],
     "type": "Oral",
     "session": "T04-III Sonar & Acoustics: Target Recognition",
-    "code": "ThA7.3",
+    "code": "ThA7",
     "date": "2026-09-24",
     "time": "09:00–09:15",
     "room": "Hotel-Bonsai I",
@@ -8342,7 +8653,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#tha7_03",
     "affiliations": [
       "Seoul National University"
-    ]
+    ],
+    "presentation": "ThA7.3"
   },
   {
     "id": "237",
@@ -8355,7 +8667,7 @@
     ],
     "type": "Oral",
     "session": "T04-III Sonar & Acoustics: Target Recognition",
-    "code": "ThA7.4",
+    "code": "ThA7",
     "date": "2026-09-24",
     "time": "09:15–09:30",
     "room": "Hotel-Bonsai I",
@@ -8367,7 +8679,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#tha7_04",
     "affiliations": [
       "Kitware, Inc"
-    ]
+    ],
+    "presentation": "ThA7.4"
   },
   {
     "id": "99",
@@ -8379,7 +8692,7 @@
     ],
     "type": "Oral",
     "session": "T04-III Sonar & Acoustics: Target Recognition",
-    "code": "ThA7.5",
+    "code": "ThA7",
     "date": "2026-09-24",
     "time": "09:30–09:45",
     "room": "Hotel-Bonsai I",
@@ -8392,7 +8705,8 @@
     "affiliations": [
       "Brigham Young University",
       "Cross Stream Consulting"
-    ]
+    ],
+    "presentation": "ThA7.5"
   },
   {
     "id": "208",
@@ -8405,7 +8719,7 @@
     ],
     "type": "Oral",
     "session": "T04-III Sonar & Acoustics: Target Recognition",
-    "code": "ThA7.6",
+    "code": "ThA7",
     "date": "2026-09-24",
     "time": "09:45–10:00",
     "room": "Hotel-Bonsai I",
@@ -8420,7 +8734,8 @@
       "Asia Air Survey Co., Ltd",
       "KANSO Technos",
       "Ministry of the Environment"
-    ]
+    ],
+    "presentation": "ThA7.6"
   },
   {
     "id": "607",
@@ -8430,7 +8745,7 @@
     ],
     "type": "Oral",
     "session": "T08-III Ocean Observing: Observatories & Power",
-    "code": "ThA8.1",
+    "code": "ThA8",
     "date": "2026-09-24",
     "time": "08:30–08:45",
     "room": "Center-Colton I",
@@ -8442,7 +8757,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#tha8_01",
     "affiliations": [
       "Develogic GmbH"
-    ]
+    ],
+    "presentation": "ThA8.1"
   },
   {
     "id": "243",
@@ -8454,7 +8770,7 @@
     ],
     "type": "Oral",
     "session": "T08-III Ocean Observing: Observatories & Power",
-    "code": "ThA8.2",
+    "code": "ThA8",
     "date": "2026-09-24",
     "time": "08:45–09:00",
     "room": "Center-Colton I",
@@ -8466,7 +8782,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#tha8_02",
     "affiliations": [
       "University of Houston"
-    ]
+    ],
+    "presentation": "ThA8.2"
   },
   {
     "id": "561",
@@ -8480,7 +8797,7 @@
     ],
     "type": "Oral",
     "session": "T08-III Ocean Observing: Observatories & Power",
-    "code": "ThA8.3",
+    "code": "ThA8",
     "date": "2026-09-24",
     "time": "09:00–09:15",
     "room": "Center-Colton I",
@@ -8492,7 +8809,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#tha8_03",
     "affiliations": [
       "North Carolina State University"
-    ]
+    ],
+    "presentation": "ThA8.3"
   },
   {
     "id": "236",
@@ -8504,7 +8822,7 @@
     ],
     "type": "Oral",
     "session": "T08-III Ocean Observing: Observatories & Power",
-    "code": "ThA8.4",
+    "code": "ThA8",
     "date": "2026-09-24",
     "time": "09:15–09:30",
     "room": "Center-Colton I",
@@ -8517,7 +8835,8 @@
     "affiliations": [
       "Applied Physics Laboratory, University of Washington",
       "University of Washington"
-    ]
+    ],
+    "presentation": "ThA8.4"
   },
   {
     "id": "570",
@@ -8531,7 +8850,7 @@
     ],
     "type": "Oral",
     "session": "T08-III Ocean Observing: Observatories & Power",
-    "code": "ThA8.5",
+    "code": "ThA8",
     "date": "2026-09-24",
     "time": "09:30–09:45",
     "room": "Center-Colton I",
@@ -8542,7 +8861,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#tha8_05",
     "affiliations": [
       "North Carolina State University"
-    ]
+    ],
+    "presentation": "ThA8.5"
   },
   {
     "id": "3",
@@ -8558,7 +8878,7 @@
     ],
     "type": "Oral",
     "session": "T10-IV Ocean Environment: Fisheries & Aquaculture",
-    "code": "ThA9.1",
+    "code": "ThA9",
     "date": "2026-09-24",
     "time": "08:30–08:45",
     "room": "Center-Colton II",
@@ -8568,7 +8888,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#tha9_01",
     "affiliations": [
       "Washington State University"
-    ]
+    ],
+    "presentation": "ThA9.1"
   },
   {
     "id": "384",
@@ -8580,7 +8901,7 @@
     ],
     "type": "Oral",
     "session": "T10-IV Ocean Environment: Fisheries & Aquaculture",
-    "code": "ThA9.2",
+    "code": "ThA9",
     "date": "2026-09-24",
     "time": "08:45–09:00",
     "room": "Center-Colton II",
@@ -8593,7 +8914,8 @@
     "affiliations": [
       "National Taiwan Ocean University",
       "National Taiwanese University"
-    ]
+    ],
+    "presentation": "ThA9.2"
   },
   {
     "id": "503",
@@ -8604,7 +8926,7 @@
     ],
     "type": "Oral",
     "session": "T10-IV Ocean Environment: Fisheries & Aquaculture",
-    "code": "ThA9.3",
+    "code": "ThA9",
     "date": "2026-09-24",
     "time": "09:00–09:15",
     "room": "Center-Colton II",
@@ -8616,7 +8938,8 @@
     "affiliations": [
       "KTH",
       "KTH Royal Institute of Technology"
-    ]
+    ],
+    "presentation": "ThA9.3"
   },
   {
     "id": "604",
@@ -8630,7 +8953,7 @@
     ],
     "type": "Oral",
     "session": "T10-IV Ocean Environment: Fisheries & Aquaculture",
-    "code": "ThA9.4",
+    "code": "ThA9",
     "date": "2026-09-24",
     "time": "09:15–09:30",
     "room": "Center-Colton II",
@@ -8642,7 +8965,8 @@
     "affiliations": [
       "Sub Sea Sonics, LLC",
       "Teledyne Benthos"
-    ]
+    ],
+    "presentation": "ThA9.4"
   },
   {
     "id": "492",
@@ -8657,7 +8981,7 @@
     ],
     "type": "Oral",
     "session": "T10-IV Ocean Environment: Fisheries & Aquaculture",
-    "code": "ThA9.5",
+    "code": "ThA9",
     "date": "2026-09-24",
     "time": "09:30–09:45",
     "room": "Center-Colton II",
@@ -8672,7 +8996,8 @@
       "American University of Sharjah",
       "AREA Science Park",
       "Sorbonne University"
-    ]
+    ],
+    "presentation": "ThA9.5"
   },
   {
     "id": "207",
@@ -8684,7 +9009,7 @@
     ],
     "type": "Oral",
     "session": "T11-III Marine Energy: Energy Harvesting and Ocean Resource Systems",
-    "code": "ThA10.1",
+    "code": "ThA10",
     "date": "2026-09-24",
     "time": "08:30–08:45",
     "room": "Center-Colton III",
@@ -8697,7 +9022,8 @@
     "affiliations": [
       "Faculty of Electrical Engineering and Computing, University of Zagreb",
       "University of Haifa"
-    ]
+    ],
+    "presentation": "ThA10.1"
   },
   {
     "id": "282",
@@ -8711,7 +9037,7 @@
     ],
     "type": "Oral",
     "session": "T11-III Marine Energy: Energy Harvesting and Ocean Resource Systems",
-    "code": "ThA10.2",
+    "code": "ThA10",
     "date": "2026-09-24",
     "time": "08:45–09:00",
     "room": "Center-Colton III",
@@ -8723,7 +9049,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#tha10_02",
     "affiliations": [
       "Naval Postgraduate School"
-    ]
+    ],
+    "presentation": "ThA10.2"
   },
   {
     "id": "325",
@@ -8734,7 +9061,7 @@
     ],
     "type": "Oral",
     "session": "T11-III Marine Energy: Energy Harvesting and Ocean Resource Systems",
-    "code": "ThA10.3",
+    "code": "ThA10",
     "date": "2026-09-24",
     "time": "09:00–09:15",
     "room": "Center-Colton III",
@@ -8746,7 +9073,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#tha10_03",
     "affiliations": [
       "NSWC PCD"
-    ]
+    ],
+    "presentation": "ThA10.3"
   },
   {
     "id": "395",
@@ -8757,7 +9085,7 @@
     ],
     "type": "Oral",
     "session": "T11-III Marine Energy: Energy Harvesting and Ocean Resource Systems",
-    "code": "ThA10.4",
+    "code": "ThA10",
     "date": "2026-09-24",
     "time": "09:15–09:30",
     "room": "Center-Colton III",
@@ -8770,7 +9098,8 @@
     "affiliations": [
       "IIT Bombay",
       "Indian Institute of Technology, Bombay"
-    ]
+    ],
+    "presentation": "ThA10.4"
   },
   {
     "id": "388",
@@ -8780,7 +9109,7 @@
     ],
     "type": "Oral",
     "session": "T11-III Marine Energy: Energy Harvesting and Ocean Resource Systems",
-    "code": "ThA10.5",
+    "code": "ThA10",
     "date": "2026-09-24",
     "time": "09:30–09:45",
     "room": "Center-Colton III",
@@ -8792,7 +9121,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#tha10_05",
     "affiliations": [
       "Impossible Metals"
-    ]
+    ],
+    "presentation": "ThA10.5"
   },
   {
     "id": "610",
@@ -8807,7 +9137,7 @@
     ],
     "type": "Oral",
     "session": "T05-II Communications: Networks & Optical Links",
-    "code": "ThB4.1",
+    "code": "ThB4",
     "date": "2026-09-24",
     "time": "10:30–10:45",
     "room": "Hotel-Ironwood",
@@ -8820,7 +9150,8 @@
     "affiliations": [
       "Tokyo University of Marine Science and Technology",
       "Trans-Tokyo Bay Highway Corporation"
-    ]
+    ],
+    "presentation": "ThB4.1"
   },
   {
     "id": "378",
@@ -8840,7 +9171,7 @@
     ],
     "type": "Oral",
     "session": "T05-II Communications: Networks & Optical Links",
-    "code": "ThB4.2",
+    "code": "ThB4",
     "date": "2026-09-24",
     "time": "10:45–11:00",
     "room": "Hotel-Ironwood",
@@ -8859,7 +9190,8 @@
       "Hydromea S A",
       "-4H-JENA Engineering GmbH",
       "National University of Singapore"
-    ]
+    ],
+    "presentation": "ThB4.2"
   },
   {
     "id": "405",
@@ -8871,7 +9203,7 @@
     ],
     "type": "Oral",
     "session": "T05-II Communications: Networks & Optical Links",
-    "code": "ThB4.3",
+    "code": "ThB4",
     "date": "2026-09-24",
     "time": "11:00–11:15",
     "room": "Hotel-Ironwood",
@@ -8884,7 +9216,8 @@
     "affiliations": [
       "Yeungnam University",
       "Yeungnam Universtiy"
-    ]
+    ],
+    "presentation": "ThB4.3"
   },
   {
     "id": "266",
@@ -8899,7 +9232,7 @@
     ],
     "type": "Oral",
     "session": "T05-II Communications: Networks & Optical Links",
-    "code": "ThB4.4",
+    "code": "ThB4",
     "date": "2026-09-24",
     "time": "11:15–11:30",
     "room": "Hotel-Ironwood",
@@ -8912,7 +9245,8 @@
     "affiliations": [
       "IHI Corporation",
       "Furuno Electric Co., Ltd"
-    ]
+    ],
+    "presentation": "ThB4.4"
   },
   {
     "id": "526",
@@ -8922,7 +9256,7 @@
     ],
     "type": "Oral",
     "session": "T05-II Communications: Networks & Optical Links",
-    "code": "ThB4.5",
+    "code": "ThB4",
     "date": "2026-09-24",
     "time": "11:30–11:45",
     "room": "Hotel-Ironwood",
@@ -8934,7 +9268,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#thb4_05",
     "affiliations": [
       "DLR"
-    ]
+    ],
+    "presentation": "ThB4.5"
   },
   {
     "id": "637",
@@ -8949,7 +9284,7 @@
     ],
     "type": "Oral",
     "session": "T02-II Vehicles & Platforms: Bio-Inspired Vehicles",
-    "code": "ThB5.1",
+    "code": "ThB5",
     "date": "2026-09-24",
     "time": "10:30–10:45",
     "room": "Hotel-Redwood",
@@ -8965,7 +9300,8 @@
       "Dalhousie University",
       "Seahawk Robotics Inc",
       "Seahawk Robotics"
-    ]
+    ],
+    "presentation": "ThB5.1"
   },
   {
     "id": "582",
@@ -8977,7 +9313,7 @@
     ],
     "type": "Oral",
     "session": "T02-II Vehicles & Platforms: Bio-Inspired Vehicles",
-    "code": "ThB5.2",
+    "code": "ThB5",
     "date": "2026-09-24",
     "time": "10:45–11:00",
     "room": "Hotel-Redwood",
@@ -8989,7 +9325,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#thb5_02",
     "affiliations": [
       "Princeton University"
-    ]
+    ],
+    "presentation": "ThB5.2"
   },
   {
     "id": "110",
@@ -9005,7 +9342,7 @@
     ],
     "type": "Oral",
     "session": "T02-II Vehicles & Platforms: Bio-Inspired Vehicles",
-    "code": "ThB5.3",
+    "code": "ThB5",
     "date": "2026-09-24",
     "time": "11:00–11:15",
     "room": "Hotel-Redwood",
@@ -9018,7 +9355,8 @@
     "affiliations": [
       "KTH",
       "KTH Royal Institute of Technology"
-    ]
+    ],
+    "presentation": "ThB5.3"
   },
   {
     "id": "162",
@@ -9030,7 +9368,7 @@
     ],
     "type": "Oral",
     "session": "T02-II Vehicles & Platforms: Bio-Inspired Vehicles",
-    "code": "ThB5.4",
+    "code": "ThB5",
     "date": "2026-09-24",
     "time": "11:15–11:30",
     "room": "Hotel-Redwood",
@@ -9043,7 +9381,8 @@
       "University College London",
       "Newton International College",
       "YH Intelligence Technology, Beijing, Co., Ltd"
-    ]
+    ],
+    "presentation": "ThB5.4"
   },
   {
     "id": "144",
@@ -9054,7 +9393,7 @@
     ],
     "type": "Oral",
     "session": "T06-III Imaging & Vision: Detection & Tracking",
-    "code": "ThB6.1",
+    "code": "ThB6",
     "date": "2026-09-24",
     "time": "10:30–10:45",
     "room": "Hotel-Cottonwood",
@@ -9066,7 +9405,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#thb6_01",
     "affiliations": [
       "University of South Carolina"
-    ]
+    ],
+    "presentation": "ThB6.1"
   },
   {
     "id": "223",
@@ -9079,7 +9419,7 @@
     ],
     "type": "Oral",
     "session": "T06-III Imaging & Vision: Detection & Tracking",
-    "code": "ThB6.2",
+    "code": "ThB6",
     "date": "2026-09-24",
     "time": "10:45–11:00",
     "room": "Hotel-Cottonwood",
@@ -9091,7 +9431,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#thb6_02",
     "affiliations": [
       "University of South Carolina"
-    ]
+    ],
+    "presentation": "ThB6.2"
   },
   {
     "id": "361",
@@ -9103,7 +9444,7 @@
     ],
     "type": "Oral",
     "session": "T06-III Imaging & Vision: Detection & Tracking",
-    "code": "ThB6.3",
+    "code": "ThB6",
     "date": "2026-09-24",
     "time": "11:00–11:15",
     "room": "Hotel-Cottonwood",
@@ -9115,7 +9456,8 @@
     "affiliations": [
       "Indian Institute of Technology Madras",
       "Virginia Tech"
-    ]
+    ],
+    "presentation": "ThB6.3"
   },
   {
     "id": "191",
@@ -9130,7 +9472,7 @@
     ],
     "type": "Oral",
     "session": "T06-III Imaging & Vision: Detection & Tracking",
-    "code": "ThB6.4",
+    "code": "ThB6",
     "date": "2026-09-24",
     "time": "11:15–11:30",
     "room": "Hotel-Cottonwood",
@@ -9143,7 +9485,8 @@
     "affiliations": [
       "University of Essex",
       "University of Cambridge"
-    ]
+    ],
+    "presentation": "ThB6.4"
   },
   {
     "id": "235",
@@ -9153,7 +9496,7 @@
     ],
     "type": "Oral",
     "session": "T06-III Imaging & Vision: Detection & Tracking",
-    "code": "ThB6.5",
+    "code": "ThB6",
     "date": "2026-09-24",
     "time": "11:30–11:45",
     "room": "Hotel-Cottonwood",
@@ -9165,7 +9508,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#thb6_05",
     "affiliations": [
       "Sailing Team Darmstadt E. V"
-    ]
+    ],
+    "presentation": "ThB6.5"
   },
   {
     "id": "156",
@@ -9176,7 +9520,7 @@
     ],
     "type": "Oral",
     "session": "T06-III Imaging & Vision: Detection & Tracking",
-    "code": "ThB6.6",
+    "code": "ThB6",
     "date": "2026-09-24",
     "time": "11:45–12:00",
     "room": "Hotel-Cottonwood",
@@ -9188,7 +9532,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#thb6_06",
     "affiliations": [
       "University of Southern Denmark"
-    ]
+    ],
+    "presentation": "ThB6.6"
   },
   {
     "id": "187",
@@ -9201,7 +9546,7 @@
     ],
     "type": "Oral",
     "session": "T04-IV Sonar & Acoustics: Detection & Estimation",
-    "code": "ThB7.1",
+    "code": "ThB7",
     "date": "2026-09-24",
     "time": "10:30–10:45",
     "room": "Hotel-Bonsai I",
@@ -9213,7 +9558,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#thb7_01",
     "affiliations": [
       "Sejong University"
-    ]
+    ],
+    "presentation": "ThB7.1"
   },
   {
     "id": "46",
@@ -9223,7 +9569,7 @@
     ],
     "type": "Oral",
     "session": "T04-IV Sonar & Acoustics: Detection & Estimation",
-    "code": "ThB7.2",
+    "code": "ThB7",
     "date": "2026-09-24",
     "time": "10:45–11:00",
     "room": "Hotel-Bonsai I",
@@ -9234,7 +9580,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#thb7_02",
     "affiliations": [
       "Swedish Defence Research Agency"
-    ]
+    ],
+    "presentation": "ThB7.2"
   },
   {
     "id": "48",
@@ -9244,7 +9591,7 @@
     ],
     "type": "Oral",
     "session": "T04-IV Sonar & Acoustics: Detection & Estimation",
-    "code": "ThB7.3",
+    "code": "ThB7",
     "date": "2026-09-24",
     "time": "11:00–11:15",
     "room": "Hotel-Bonsai I",
@@ -9255,7 +9602,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#thb7_03",
     "affiliations": [
       "Swedish Defence Research Agency"
-    ]
+    ],
+    "presentation": "ThB7.3"
   },
   {
     "id": "41",
@@ -9266,7 +9614,7 @@
     ],
     "type": "Oral",
     "session": "T04-IV Sonar & Acoustics: Detection & Estimation",
-    "code": "ThB7.4",
+    "code": "ThB7",
     "date": "2026-09-24",
     "time": "11:15–11:30",
     "room": "Hotel-Bonsai I",
@@ -9278,7 +9626,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#thb7_04",
     "affiliations": [
       "University of Rhode Island"
-    ]
+    ],
+    "presentation": "ThB7.4"
   },
   {
     "id": "179",
@@ -9290,7 +9639,7 @@
     ],
     "type": "Oral",
     "session": "T04-IV Sonar & Acoustics: Detection & Estimation",
-    "code": "ThB7.5",
+    "code": "ThB7",
     "date": "2026-09-24",
     "time": "11:30–11:45",
     "room": "Hotel-Bonsai I",
@@ -9303,7 +9652,8 @@
     "affiliations": [
       "Seoul National University",
       "Woods Hole Oceanographic Institution"
-    ]
+    ],
+    "presentation": "ThB7.5"
   },
   {
     "id": "302",
@@ -9318,7 +9668,7 @@
     ],
     "type": "Oral",
     "session": "T08-IV Ocean Observing: Buoys & Floats",
-    "code": "ThB8.1",
+    "code": "ThB8",
     "date": "2026-09-24",
     "time": "10:30–10:45",
     "room": "Center-Colton I",
@@ -9331,7 +9681,8 @@
     "affiliations": [
       "NOAA",
       "ECU Coastal Studies Institute"
-    ]
+    ],
+    "presentation": "ThB8.1"
   },
   {
     "id": "439",
@@ -9347,7 +9698,7 @@
     ],
     "type": "Oral",
     "session": "T08-IV Ocean Observing: Buoys & Floats",
-    "code": "ThB8.2",
+    "code": "ThB8",
     "date": "2026-09-24",
     "time": "10:45–11:00",
     "room": "Center-Colton I",
@@ -9360,7 +9711,8 @@
     "affiliations": [
       "University of Washington",
       "National Oceanic and Atmospheric Administration"
-    ]
+    ],
+    "presentation": "ThB8.2"
   },
   {
     "id": "419",
@@ -9374,7 +9726,7 @@
     ],
     "type": "Oral",
     "session": "T08-IV Ocean Observing: Buoys & Floats",
-    "code": "ThB8.3",
+    "code": "ThB8",
     "date": "2026-09-24",
     "time": "11:00–11:15",
     "room": "Center-Colton I",
@@ -9387,7 +9739,8 @@
     "affiliations": [
       "Ocean Data Network",
       "Environmental Defense Fund"
-    ]
+    ],
+    "presentation": "ThB8.3"
   },
   {
     "id": "146",
@@ -9402,7 +9755,7 @@
     ],
     "type": "Oral",
     "session": "T08-IV Ocean Observing: Buoys & Floats",
-    "code": "ThB8.4",
+    "code": "ThB8",
     "date": "2026-09-24",
     "time": "11:15–11:30",
     "room": "Center-Colton I",
@@ -9415,7 +9768,8 @@
     "affiliations": [
       "Louisiana State University",
       "Louisiana State University Agricultural Center"
-    ]
+    ],
+    "presentation": "ThB8.4"
   },
   {
     "id": "242",
@@ -9428,7 +9782,7 @@
     ],
     "type": "Oral",
     "session": "T08-IV Ocean Observing: Buoys & Floats",
-    "code": "ThB8.5",
+    "code": "ThB8",
     "date": "2026-09-24",
     "time": "11:30–11:45",
     "room": "Center-Colton I",
@@ -9441,7 +9795,8 @@
     "affiliations": [
       "Sofar Ocean",
       "Sofar Ocean Technologies"
-    ]
+    ],
+    "presentation": "ThB8.5"
   },
   {
     "id": "37",
@@ -9455,7 +9810,7 @@
     ],
     "type": "Oral",
     "session": "T08-IV Ocean Observing: Buoys & Floats",
-    "code": "ThB8.6",
+    "code": "ThB8",
     "date": "2026-09-24",
     "time": "11:45–12:00",
     "room": "Center-Colton I",
@@ -9469,7 +9824,8 @@
       "Bureau of Meteorology",
       "Flowershift",
       "Satlink"
-    ]
+    ],
+    "presentation": "ThB8.6"
   },
   {
     "id": "164",
@@ -9481,7 +9837,7 @@
     ],
     "type": "Oral",
     "session": "T07-III Ocean AI & Data: ML for Ocean Forecasting",
-    "code": "ThB9.1",
+    "code": "ThB9",
     "date": "2026-09-24",
     "time": "10:30–10:45",
     "room": "Center-Colton II",
@@ -9495,7 +9851,8 @@
       "University of Oxford",
       "University of Illinois Urbana-Champaign",
       "YH Intelligence Technology, Beijing, Co., Ltd"
-    ]
+    ],
+    "presentation": "ThB9.1"
   },
   {
     "id": "252",
@@ -9507,7 +9864,7 @@
     ],
     "type": "Oral",
     "session": "T07-III Ocean AI & Data: ML for Ocean Forecasting",
-    "code": "ThB9.2",
+    "code": "ThB9",
     "date": "2026-09-24",
     "time": "10:45–11:00",
     "room": "Center-Colton II",
@@ -9519,7 +9876,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#thb9_02",
     "affiliations": [
       "Michigan Technological University"
-    ]
+    ],
+    "presentation": "ThB9.2"
   },
   {
     "id": "95",
@@ -9534,7 +9892,7 @@
     ],
     "type": "Oral",
     "session": "T07-III Ocean AI & Data: ML for Ocean Forecasting",
-    "code": "ThB9.3",
+    "code": "ThB9",
     "date": "2026-09-24",
     "time": "11:00–11:15",
     "room": "Center-Colton II",
@@ -9545,7 +9903,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#thb9_03",
     "affiliations": [
       "Pacific Northwest National Laboratory"
-    ]
+    ],
+    "presentation": "ThB9.3"
   },
   {
     "id": "537",
@@ -9556,7 +9915,7 @@
     ],
     "type": "Oral",
     "session": "T07-III Ocean AI & Data: ML for Ocean Forecasting",
-    "code": "ThB9.4",
+    "code": "ThB9",
     "date": "2026-09-24",
     "time": "11:15–11:30",
     "room": "Center-Colton II",
@@ -9568,7 +9927,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#thb9_04",
     "affiliations": [
       "Massachusetts Institute of Technology"
-    ]
+    ],
+    "presentation": "ThB9.4"
   },
   {
     "id": "540",
@@ -9581,7 +9941,7 @@
     ],
     "type": "Oral",
     "session": "T07-III Ocean AI & Data: ML for Ocean Forecasting",
-    "code": "ThB9.5",
+    "code": "ThB9",
     "date": "2026-09-24",
     "time": "11:30–11:45",
     "room": "Center-Colton II",
@@ -9595,7 +9955,8 @@
       "University of Maryland, College Park",
       "University of Washington",
       "University of Maryland"
-    ]
+    ],
+    "presentation": "ThB9.5"
   },
   {
     "id": "326",
@@ -9605,7 +9966,7 @@
     ],
     "type": "Oral",
     "session": "T02-III Vehicles & Platforms: Hydrodynamics & Naval Architecture",
-    "code": "ThC2.1",
+    "code": "ThC2",
     "date": "2026-09-24",
     "time": "13:30–13:45",
     "room": "Hotel-Bonsai II/III",
@@ -9617,7 +9978,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#thc2_01",
     "affiliations": [
       "NSWC PCD"
-    ]
+    ],
+    "presentation": "ThC2.1"
   },
   {
     "id": "484",
@@ -9629,7 +9991,7 @@
     ],
     "type": "Oral",
     "session": "T02-III Vehicles & Platforms: Hydrodynamics & Naval Architecture",
-    "code": "ThC2.2",
+    "code": "ThC2",
     "date": "2026-09-24",
     "time": "13:45–14:00",
     "room": "Hotel-Bonsai II/III",
@@ -9642,7 +10004,8 @@
     "affiliations": [
       "Virginia Polytechnic Institute and State University",
       "Virginia Tech"
-    ]
+    ],
+    "presentation": "ThC2.2"
   },
   {
     "id": "279",
@@ -9656,7 +10019,7 @@
     ],
     "type": "Oral",
     "session": "T02-III Vehicles & Platforms: Hydrodynamics & Naval Architecture",
-    "code": "ThC2.3",
+    "code": "ThC2",
     "date": "2026-09-24",
     "time": "14:00–14:15",
     "room": "Hotel-Bonsai II/III",
@@ -9668,7 +10031,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#thc2_03",
     "affiliations": [
       "Texas A&M University"
-    ]
+    ],
+    "presentation": "ThC2.3"
   },
   {
     "id": "380",
@@ -9680,7 +10044,7 @@
     ],
     "type": "Oral",
     "session": "T02-III Vehicles & Platforms: Hydrodynamics & Naval Architecture",
-    "code": "ThC2.4",
+    "code": "ThC2",
     "date": "2026-09-24",
     "time": "14:15–14:30",
     "room": "Hotel-Bonsai II/III",
@@ -9693,7 +10057,8 @@
     "affiliations": [
       "U.S. Naval Academy",
       "United States Naval Academy"
-    ]
+    ],
+    "presentation": "ThC2.4"
   },
   {
     "id": "8",
@@ -9705,7 +10070,7 @@
     ],
     "type": "Oral",
     "session": "T02-III Vehicles & Platforms: Hydrodynamics & Naval Architecture",
-    "code": "ThC2.5",
+    "code": "ThC2",
     "date": "2026-09-24",
     "time": "14:30–14:45",
     "room": "Hotel-Bonsai II/III",
@@ -9715,7 +10080,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#thc2_05",
     "affiliations": [
       "Newcastle University"
-    ]
+    ],
+    "presentation": "ThC2.5"
   },
   {
     "id": "297",
@@ -9733,7 +10099,7 @@
     ],
     "type": "Oral",
     "session": "T01-IV Autonomy: Multi-Vehicle Coordination",
-    "code": "ThC4.1",
+    "code": "ThC4",
     "date": "2026-09-24",
     "time": "13:30–13:45",
     "room": "Hotel-Ironwood",
@@ -9745,7 +10111,8 @@
       "Monterey Bay Aquarium Research Institute",
       "MBARI Synchro",
       "MBARI"
-    ]
+    ],
+    "presentation": "ThC4.1"
   },
   {
     "id": "346",
@@ -9756,7 +10123,7 @@
     ],
     "type": "Oral",
     "session": "T01-IV Autonomy: Multi-Vehicle Coordination",
-    "code": "ThC4.2",
+    "code": "ThC4",
     "date": "2026-09-24",
     "time": "13:45–14:00",
     "room": "Hotel-Ironwood",
@@ -9768,7 +10135,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#thc4_02",
     "affiliations": [
       "Oregon State University"
-    ]
+    ],
+    "presentation": "ThC4.2"
   },
   {
     "id": "225",
@@ -9785,7 +10153,7 @@
     ],
     "type": "Oral",
     "session": "T01-IV Autonomy: Multi-Vehicle Coordination",
-    "code": "ThC4.3",
+    "code": "ThC4",
     "date": "2026-09-24",
     "time": "14:00–14:15",
     "room": "Hotel-Ironwood",
@@ -9800,7 +10168,8 @@
       "National Maritime Research Institute, Japan",
       "JAMSTEC",
       "Japan Agency for Marine-Earth Science and Technology"
-    ]
+    ],
+    "presentation": "ThC4.3"
   },
   {
     "id": "280",
@@ -9814,7 +10183,7 @@
     ],
     "type": "Oral",
     "session": "T01-IV Autonomy: Multi-Vehicle Coordination",
-    "code": "ThC4.4",
+    "code": "ThC4",
     "date": "2026-09-24",
     "time": "14:15–14:30",
     "room": "Hotel-Ironwood",
@@ -9828,7 +10197,8 @@
       "POSTECH",
       "Pohang University of Science and Technology",
       "POSTECH(Pohang University of Science and Technology)"
-    ]
+    ],
+    "presentation": "ThC4.4"
   },
   {
     "id": "125",
@@ -9840,7 +10210,7 @@
     ],
     "type": "Oral",
     "session": "T01-IV Autonomy: Multi-Vehicle Coordination",
-    "code": "ThC4.5",
+    "code": "ThC4",
     "date": "2026-09-24",
     "time": "14:30–14:45",
     "room": "Hotel-Ironwood",
@@ -9854,7 +10224,8 @@
       "Escola Naval",
       "CINAV - Portuguese Naval Academy",
       "CINAV"
-    ]
+    ],
+    "presentation": "ThC4.5"
   },
   {
     "id": "508",
@@ -9865,7 +10236,7 @@
     ],
     "type": "Oral",
     "session": "T01-IV Autonomy: Multi-Vehicle Coordination",
-    "code": "ThC4.6",
+    "code": "ThC4",
     "date": "2026-09-24",
     "time": "14:45–15:00",
     "room": "Hotel-Ironwood",
@@ -9878,7 +10249,8 @@
     "affiliations": [
       "NEREID Ocean Conservation",
       "McGill University"
-    ]
+    ],
+    "presentation": "ThC4.6"
   },
   {
     "id": "120",
@@ -9889,7 +10261,7 @@
     ],
     "type": "Oral",
     "session": "T03-V Navigation & Control: Dynamics & Digital Twins",
-    "code": "ThC5.1",
+    "code": "ThC5",
     "date": "2026-09-24",
     "time": "13:30–13:45",
     "room": "Hotel-Redwood",
@@ -9901,7 +10273,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#thc5_01",
     "affiliations": [
       "Naval Postgraduate School"
-    ]
+    ],
+    "presentation": "ThC5.1"
   },
   {
     "id": "354",
@@ -9918,7 +10291,7 @@
     ],
     "type": "Oral",
     "session": "T03-V Navigation & Control: Dynamics & Digital Twins",
-    "code": "ThC5.2",
+    "code": "ThC5",
     "date": "2026-09-24",
     "time": "13:45–14:00",
     "room": "Hotel-Redwood",
@@ -9935,7 +10308,8 @@
       "Naval Undersea Warfare Center",
       "Texas A&M University",
       "University of Massachusetts Dartmouth"
-    ]
+    ],
+    "presentation": "ThC5.2"
   },
   {
     "id": "442",
@@ -9952,7 +10326,7 @@
     ],
     "type": "Oral",
     "session": "T03-V Navigation & Control: Dynamics & Digital Twins",
-    "code": "ThC5.3",
+    "code": "ThC5",
     "date": "2026-09-24",
     "time": "14:00–14:15",
     "room": "Hotel-Redwood",
@@ -9969,7 +10343,8 @@
       "UMass Dartmouth",
       "Texas A&M University",
       "University of Massachusetts Dartmouth"
-    ]
+    ],
+    "presentation": "ThC5.3"
   },
   {
     "id": "364",
@@ -9982,7 +10357,7 @@
     ],
     "type": "Oral",
     "session": "T03-V Navigation & Control: Dynamics & Digital Twins",
-    "code": "ThC5.4",
+    "code": "ThC5",
     "date": "2026-09-24",
     "time": "14:15–14:30",
     "room": "Hotel-Redwood",
@@ -9994,7 +10369,8 @@
     "affiliations": [
       "University of Michigan",
       "University of Michigan-Ann Arbor"
-    ]
+    ],
+    "presentation": "ThC5.4"
   },
   {
     "id": "22",
@@ -10005,7 +10381,7 @@
     ],
     "type": "Oral",
     "session": "T07-IV Ocean AI & Data: Foundation Models & XAI",
-    "code": "ThC6.1",
+    "code": "ThC6",
     "date": "2026-09-24",
     "time": "13:30–13:45",
     "room": "Hotel-Cottonwood",
@@ -10017,7 +10393,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#thc6_01",
     "affiliations": [
       "Florida International University"
-    ]
+    ],
+    "presentation": "ThC6.1"
   },
   {
     "id": "357",
@@ -10028,7 +10405,7 @@
     ],
     "type": "Oral",
     "session": "T07-IV Ocean AI & Data: Foundation Models & XAI",
-    "code": "ThC6.2",
+    "code": "ThC6",
     "date": "2026-09-24",
     "time": "13:45–14:00",
     "room": "Hotel-Cottonwood",
@@ -10040,7 +10417,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#thc6_02",
     "affiliations": [
       "University of Missouri"
-    ]
+    ],
+    "presentation": "ThC6.2"
   },
   {
     "id": "541",
@@ -10051,7 +10429,7 @@
     ],
     "type": "Oral",
     "session": "T07-IV Ocean AI & Data: Foundation Models & XAI",
-    "code": "ThC6.3",
+    "code": "ThC6",
     "date": "2026-09-24",
     "time": "14:00–14:15",
     "room": "Hotel-Cottonwood",
@@ -10064,7 +10442,8 @@
     "affiliations": [
       "Memorial Univeristy, Department of Computer Science",
       "Memorial University"
-    ]
+    ],
+    "presentation": "ThC6.3"
   },
   {
     "id": "157",
@@ -10076,7 +10455,7 @@
     ],
     "type": "Oral",
     "session": "T07-IV Ocean AI & Data: Foundation Models & XAI",
-    "code": "ThC6.4",
+    "code": "ThC6",
     "date": "2026-09-24",
     "time": "14:15–14:30",
     "room": "Hotel-Cottonwood",
@@ -10089,7 +10468,8 @@
       "Chongqing Depu Foreign Language School",
       "Carnegie Mellon University",
       "YH Intelligence Technology, Beijing, Co., Ltd"
-    ]
+    ],
+    "presentation": "ThC6.4"
   },
   {
     "id": "472",
@@ -10104,7 +10484,7 @@
     ],
     "type": "Oral",
     "session": "T07-IV Ocean AI & Data: Foundation Models & XAI",
-    "code": "ThC6.5",
+    "code": "ThC6",
     "date": "2026-09-24",
     "time": "14:30–14:45",
     "room": "Hotel-Cottonwood",
@@ -10118,7 +10498,8 @@
       "University of New Hampshire",
       "Naval Undersea Warfare Center Newport Division",
       "Naval Undersea Warfare Center Keyport Division"
-    ]
+    ],
+    "presentation": "ThC6.5"
   },
   {
     "id": "56",
@@ -10131,7 +10512,7 @@
     ],
     "type": "Oral",
     "session": "T04-V Sonar & Acoustics: Sonar Imaging & 3D",
-    "code": "ThC7.1",
+    "code": "ThC7",
     "date": "2026-09-24",
     "time": "13:30–13:45",
     "room": "Hotel-Bonsai I",
@@ -10145,7 +10526,8 @@
       "POSTECH",
       "Pohang University of Science and Technology",
       "POSTECH(Pohang University of Science and Technology)"
-    ]
+    ],
+    "presentation": "ThC7.1"
   },
   {
     "id": "215",
@@ -10157,7 +10539,7 @@
     ],
     "type": "Oral",
     "session": "T04-V Sonar & Acoustics: Sonar Imaging & 3D",
-    "code": "ThC7.2",
+    "code": "ThC7",
     "date": "2026-09-24",
     "time": "13:45–14:00",
     "room": "Hotel-Bonsai I",
@@ -10170,7 +10552,8 @@
     "affiliations": [
       "Royal Military Academy",
       "Royal Military Academy of Belgium"
-    ]
+    ],
+    "presentation": "ThC7.2"
   },
   {
     "id": "369",
@@ -10182,7 +10565,7 @@
     ],
     "type": "Oral",
     "session": "T04-V Sonar & Acoustics: Sonar Imaging & 3D",
-    "code": "ThC7.3",
+    "code": "ThC7",
     "date": "2026-09-24",
     "time": "14:00–14:15",
     "room": "Hotel-Bonsai I",
@@ -10195,7 +10578,8 @@
     "affiliations": [
       "Korea Research Institute of Ships and Ocean Engineering",
       "Korea Research Institute of Ships & Ocean Engineering"
-    ]
+    ],
+    "presentation": "ThC7.3"
   },
   {
     "id": "423",
@@ -10207,7 +10591,7 @@
     ],
     "type": "Oral",
     "session": "T04-V Sonar & Acoustics: Sonar Imaging & 3D",
-    "code": "ThC7.4",
+    "code": "ThC7",
     "date": "2026-09-24",
     "time": "14:15–14:30",
     "room": "Hotel-Bonsai I",
@@ -10221,7 +10605,8 @@
       "German Aerospace Center (DLR)",
       "TKMS ATLAS ELEKTRONIK GmbH",
       "DLR"
-    ]
+    ],
+    "presentation": "ThC7.4"
   },
   {
     "id": "488",
@@ -10239,7 +10624,7 @@
     ],
     "type": "Oral",
     "session": "T04-V Sonar & Acoustics: Sonar Imaging & 3D",
-    "code": "ThC7.5",
+    "code": "ThC7",
     "date": "2026-09-24",
     "time": "14:30–14:45",
     "room": "Hotel-Bonsai I",
@@ -10253,7 +10638,8 @@
       "University of Florida",
       "University of South Florida",
       "University of Miami"
-    ]
+    ],
+    "presentation": "ThC7.5"
   },
   {
     "id": "165",
@@ -10264,7 +10650,7 @@
     ],
     "type": "Oral",
     "session": "T12-III Policy & Society: Education & Outreach",
-    "code": "ThC8.1",
+    "code": "ThC8",
     "date": "2026-09-24",
     "time": "13:30–13:45",
     "room": "Center-Colton I",
@@ -10276,7 +10662,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#thc8_01",
     "affiliations": [
       "Massachusetts Institute of Technology"
-    ]
+    ],
+    "presentation": "ThC8.1"
   },
   {
     "id": "171",
@@ -10287,7 +10674,7 @@
     ],
     "type": "Oral",
     "session": "T12-III Policy & Society: Education & Outreach",
-    "code": "ThC8.2",
+    "code": "ThC8",
     "date": "2026-09-24",
     "time": "13:45–14:00",
     "room": "Center-Colton I",
@@ -10299,7 +10686,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#thc8_02",
     "affiliations": [
       "Massachusetts Institute of Technology"
-    ]
+    ],
+    "presentation": "ThC8.2"
   },
   {
     "id": "267",
@@ -10317,7 +10705,7 @@
     ],
     "type": "Oral",
     "session": "T12-III Policy & Society: Education & Outreach",
-    "code": "ThC8.3",
+    "code": "ThC8",
     "date": "2026-09-24",
     "time": "14:00–14:15",
     "room": "Center-Colton I",
@@ -10330,7 +10718,8 @@
       "Università Politecnica Delle Marche",
       "Università Politecnica Delle Marche, Ancona",
       "Università ECampus"
-    ]
+    ],
+    "presentation": "ThC8.3"
   },
   {
     "id": "592",
@@ -10342,7 +10731,7 @@
     ],
     "type": "Oral",
     "session": "T12-III Policy & Society: Education & Outreach",
-    "code": "ThC8.4",
+    "code": "ThC8",
     "date": "2026-09-24",
     "time": "14:15–14:30",
     "room": "Center-Colton I",
@@ -10353,7 +10742,8 @@
     "url": "https://controls.papercept.net/conferences/conferences/OCEANS26B/program/OCEANS26B_ContentListWeb_4.html#thc8_04",
     "affiliations": [
       "Indiana University"
-    ]
+    ],
+    "presentation": "ThC8.4"
   },
   {
     "id": "65",
@@ -10365,7 +10755,7 @@
     ],
     "type": "Oral",
     "session": "T12-III Policy & Society: Education & Outreach",
-    "code": "ThC8.5",
+    "code": "ThC8",
     "date": "2026-09-24",
     "time": "14:30–14:45",
     "room": "Center-Colton I",
@@ -10379,6 +10769,7 @@
       "CINAV, Portuguese Naval Academy",
       "Portuguse Naval Academy (CINAV) and Nova IMS",
       "CINAV"
-    ]
+    ],
+    "presentation": "ThC8.5"
   }
 ]

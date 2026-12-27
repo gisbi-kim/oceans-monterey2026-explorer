@@ -141,6 +141,10 @@ def collect(client, cache):
             assert "poster" not in first
             first["poster"] = (f"{row['code']} · Wed, Sep 23 · {row['time']} · {row['room']}")
     assert codes == keywords.keys() and len(codes) == 413
+    for row in works.values():
+        row["presentation"] = row["code"]
+        row["code"] = row["presentation"].rsplit(".", 1)[0]
+    assert len({row["code"] for row in works.values()}) == 45
     return list(works.values())
 
 

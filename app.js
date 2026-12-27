@@ -197,7 +197,7 @@ function bind(){
 let separateCodes=false;
 async function start(){
   backdrop();
-  const response=await fetch("data.json");
+  const response=await fetch("data.json?v=sessions2");
   if(!response.ok)throw Error(response.statusText);
   const rows=await response.json();
   separateCodes=summary(rows,"code").length>summary(rows,"session").length;
